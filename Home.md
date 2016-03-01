@@ -10,18 +10,18 @@ ready to be used out of the box.
 
 # Documentation for...
 
-1. [[...tool developers.|ToolDevelopers-Home]]
+1. [[...tool developers.|Tool Developers]]
     
     You want to add automatic layout capabilities
     to the editor / viewer you're developing.
 
-1. [[...algorithm developers.|AlgorithmDevelopers-Home]]
+1. [[...algorithm developers.|Algorithm Developers]]
     
     You want to implement your own layout algorithms.
     Make sure you're already familiar with the documentation for tool developers
     before starting to read this.
 
-1. [[...ELK contributors.|ElkContributors-Home]]
+1. [[...ELK contributors.|ELK Contributors]]
     
     You want to contribute to the ELK code.
 
