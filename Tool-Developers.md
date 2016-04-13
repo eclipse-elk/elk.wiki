@@ -19,9 +19,9 @@ The basic layer contains the basic core functionality of the Eclipse Layout Kern
 
 All of this is pure Java code, and the only library dependencies here are the _Eclipse Modeling Framework_ (which also works in pure Java applications without Eclipse) and _Google Guava_. Layout configuration is done by annotating graph elements with layout properties, nothing else. All that other configuration magic is added by the upper layers.
 
-## Not Quite As Basic Layer
+## Plain Java Layer
 
-The not quite as basic layer mostly adds functionality to execute layout algorithms more easily:
+The plan Java layer mostly adds functionality to execute layout algorithms more easily:
 
 1. The layout meta data service. This is where all available layout algorithms and layout properties are registered, to be queried later. The registration is either done manually (pure Java applications) or automatically (through Eclipse extension points).
 
@@ -29,9 +29,9 @@ The not quite as basic layer mostly adds functionality to execute layout algorit
 
 Just like the basic layer, this is pure Java code and completely independent of Eclipse.
 
-## Advanced Layer
+## Eclipse Layer
 
-The advanced layer integrates automatic layout with Eclipse:
+The Eclipse layer integrates automatic layout with Eclipse:
 
 1. Layout setups. A layout setup provides the connection between a given editor or graph model and the layout kernel. This basically tells ELK, "if the user invokes layout on my editor, here's how to obtain the graph to be laid out, and this is how it should be configured; now go and do your magic!"
 
