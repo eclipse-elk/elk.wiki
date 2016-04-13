@@ -7,11 +7,11 @@ At its basic, ELK is structured in three layers, each adding more convenience fu
 
 [[graphics/layout_layers.png|alt=ELK Layers]]
 
-The rest of this page tries to give you an idea of when to use each layer, and what each layer contains.
-
-## Which Layer Is for Me?
+The rest of this page tries to give you an idea of what each layer contains and when you would want to use it.
 
 ## Basic Layer
+
+**Use Case:** 
 
 The basic layer contains the basic core functionality of the Eclipse Layout Kernel:
 
@@ -23,6 +23,8 @@ All of this is pure Java code, and the only library dependencies here are the _E
 
 ## Plain Java Layer
 
+**Use Case:** 
+
 The plan Java layer mostly adds functionality to execute layout algorithms more easily:
 
 1. The layout meta data service. This is where all available layout algorithms and layout properties are registered, to be queried later. The registration is either done manually (pure Java applications) or automatically (through Eclipse extension points).
@@ -32,6 +34,8 @@ The plan Java layer mostly adds functionality to execute layout algorithms more 
 Just like the basic layer, this is pure Java code and completely independent of Eclipse.
 
 ## Eclipse Layer
+
+**Use Case:** 
 
 The Eclipse layer integrates automatic layout with Eclipse:
 
