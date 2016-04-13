@@ -5,7 +5,7 @@ It also implements a number
 of standard layout algorithms
 ready to be used out of the box.
 
-**TODO: Insert a conceptional graphic.**
+[[graphics/architecture.png|alt=ELK Architecture]]
 
 
 # Documentation for...
