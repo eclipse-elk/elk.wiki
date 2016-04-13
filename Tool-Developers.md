@@ -7,7 +7,9 @@ At its basic, ELK is structured in three layers, each adding more convenience fu
 
 [[graphics/layout_layers.png|alt=ELK Layers]]
 
-Let's briefly look at each layer in turn. To find out more about something, use the links below or the navigation area to the right.
+The rest of this page tries to give you an idea of when to use each layer, and what each layer contains.
+
+## Which Layer Is for Me?
 
 ## Basic Layer
 
