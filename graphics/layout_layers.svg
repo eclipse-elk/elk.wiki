@@ -9,8 +9,8 @@
    xmlns="http://www.w3.org/2000/svg"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="285.56598"
-   height="221.46703"
+   width="356.04315"
+   height="221.91733"
    id="svg6864"
    version="1.1"
    inkscape:version="0.91 r13725"
@@ -134,8 +134,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1.3437124"
-     inkscape:cx="170.88139"
-     inkscape:cy="133.23595"
+     inkscape:cx="189.40322"
+     inkscape:cy="163.00424"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -166,7 +166,7 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(-222.71721,-403.98785)">
+     transform="translate(-222.71721,-403.53756)">
     <rect
        style="fill:#eeeeee;fill-opacity:1;stroke:#000000;stroke-width:0.99999994;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect8680"
@@ -255,13 +255,13 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.5px;line-height:125%;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="349.70123"
+       x="365.27118"
        y="531.7511"
        id="text4318"
        sodipodi:linespacing="125%"><tspan
          id="tspan4320"
          sodipodi:role="line"
-         x="349.70123"
+         x="365.27118"
          y="531.7511"
          style="font-size:12.5px">Graph layout engine</tspan></text>
     <rect
@@ -322,5 +322,63 @@
          x="434.27106"
          y="457.7511"
          style="font-size:12.5px">Configuration store</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:80.0640564px;line-height:125%;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="914.40472"
+       y="328.20865"
+       id="text4190"
+       sodipodi:linespacing="125%"
+       transform="scale(0.55882962,1.7894542)"><tspan
+         sodipodi:role="line"
+         id="tspan4192"
+         x="914.40472"
+         y="328.20865">}</tspan></text>
+    <text
+       transform="scale(0.80180932,1.2471793)"
+       sodipodi:linespacing="125%"
+       id="text4194"
+       y="367.01492"
+       x="637.3042"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:55.80150223px;line-height:125%;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         y="367.01492"
+         x="637.3042"
+         id="tspan4196"
+         sodipodi:role="line">}</tspan></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text4198"
+       y="547.88409"
+       x="537.36877"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.5px;line-height:125%;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-size:12.5px;text-align:start;text-anchor:start"
+         y="547.88409"
+         x="537.36877"
+         sodipodi:role="line"
+         id="tspan4200">Pure</tspan><tspan
+         style="font-size:12.5px;text-align:start;text-anchor:start"
+         y="563.50909"
+         x="537.36877"
+         sodipodi:role="line"
+         id="tspan4202">Java</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.5px;line-height:125%;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="537.54376"
+       y="435.64731"
+       id="text4204"
+       sodipodi:linespacing="125%"><tspan
+         id="tspan4208"
+         sodipodi:role="line"
+         x="537.54376"
+         y="435.64731"
+         style="font-size:12.5px;text-align:start;text-anchor:start">Eclipse-</tspan><tspan
+         sodipodi:role="line"
+         x="537.54376"
+         y="451.27231"
+         style="font-size:12.5px;text-align:start;text-anchor:start"
+         id="tspan4212">specific</tspan></text>
   </g>
 </svg>
