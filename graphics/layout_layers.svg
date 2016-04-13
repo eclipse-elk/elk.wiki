@@ -134,7 +134,7 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1.3437124"
-     inkscape:cx="213.13796"
+     inkscape:cx="40.481966"
      inkscape:cy="133.23596"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
@@ -321,7 +321,7 @@
          sodipodi:role="line"
          x="434.27106"
          y="457.7511"
-         style="font-size:12.5px">Configuration store</tspan></text>
+         style="font-size:12.5px">Layout setups</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:80.0640564px;line-height:125%;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
@@ -398,6 +398,6 @@
          y="531.7511"
          x="434.27106"
          sodipodi:role="line"
-         id="tspan4209">Meta Data Service</tspan></text>
+         id="tspan4209">Meta data service</tspan></text>
   </g>
 </svg>
