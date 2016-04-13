@@ -25,6 +25,16 @@ The not quite as basic layer mostly adds functionality to execute layout algorit
 
 1. The layout meta data service. This is where all available layout algorithms and layout properties are registered, to be queried later. The registration is either done manually (pure Java applications) or automatically (through Eclipse extension points).
 
-1. The graph layout engine (`IGraphLayoutEngine` interface). Graph layout engines provide a more convenient entry point to graph layout by abstracting away from the concrete layout algorithm to be used. In theory, you are free to provide your own, custom graph layout engine. Most people will want to use our single implementation, the `RecursiveGraphLayoutEngine`. Building upon the layout meta data service, it knows how to handle the messy details of running automatic layout on graphs. In particular, it supports _hierarchy_: graphs where nodes can contain graphs themselves.
+1. The graph layout engine (`IGraphLayoutEngine` interface). Given a KGraph, graph layout engines provide a more convenient entry point to graph layout by abstracting away from the concrete layout algorithm to be used. In theory, you are free to provide your own, custom graph layout engine. Most people will want to use our single implementation, the `RecursiveGraphLayoutEngine`. Building upon the layout meta data service, it knows how to handle the messy details of running automatic layout on graphs. In particular, it supports _hierarchy_: graphs where nodes can contain graphs themselves.
+
+Just like the basic layer, this is pure Java code and completely independent of Eclipse.
 
 ## Advanced Layer
+
+The advanced layer integrates automatic layout with Eclipse:
+
+1. Layout setups. A layout setup provides the connection between a given editor or graph model and the layout kernel. This basically tells ELK, "if the user invokes layout on my editor, here's how to obtain the graph to be laid out, and this is how it should be configured; now go and do your magic!"
+
+1. Diagram layout engine. Just like the graph layout engine provided an easy entry point to automatic layout on a KGraph, diagram layout engines provide an easy entry point to automatic layout given... well, _something you want laid out_, pretty much. The diagram layout engines uses the registered layout setups to find out if any of them knows how to turn that _something_ into a KGraph and run automatic layout on it. This is the highest-level abstraction ELK provides.
+
+The advanced layer is where Eclipse dependencies come in.
