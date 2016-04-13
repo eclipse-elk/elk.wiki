@@ -134,7 +134,7 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1.3437124"
-     inkscape:cx="40.481966"
+     inkscape:cx="170.9983"
      inkscape:cy="133.23596"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
@@ -179,12 +179,12 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:LMSans10;-inkscape-font-specification:LMSans10;text-align:center;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
-       x="365.28165"
+       x="364.93091"
        y="574.53857"
        id="text7413"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans Bold'"
          sodipodi:role="line"
-         x="365.28165"
+         x="364.93091"
          y="574.53857"
          id="tspan7417">Basic Layer</tspan></text>
     <rect
@@ -237,14 +237,14 @@
     <text
        id="text4306"
        y="500.53857"
-       x="365.28165"
+       x="364.93091"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:LMSans10;-inkscape-font-specification:LMSans10;text-align:center;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        xml:space="preserve"><tspan
          id="tspan4308"
          y="500.53857"
-         x="365.28165"
+         x="364.93091"
          sodipodi:role="line"
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans Bold'">Not Quite As Basic Layer</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans Bold'">Plain Java Layer</tspan></text>
     <rect
        y="512.80023"
        x="231.90392"
@@ -276,14 +276,14 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:LMSans10;-inkscape-font-specification:LMSans10;text-align:center;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
-       x="365.64914"
+       x="364.93091"
        y="426.53857"
        id="text4330"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans Bold'"
          sodipodi:role="line"
-         x="365.64914"
+         x="364.93091"
          y="426.53857"
-         id="tspan4332">Advanced Layer</tspan></text>
+         id="tspan4332">Eclipse Layer</tspan></text>
     <rect
        style="fill:#dde3e8;fill-opacity:1;stroke:#000000;stroke-width:0.54838789;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect4360"
