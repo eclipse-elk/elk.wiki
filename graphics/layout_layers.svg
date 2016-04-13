@@ -134,8 +134,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1.3437124"
-     inkscape:cx="181.53321"
-     inkscape:cy="103.46769"
+     inkscape:cx="213.13796"
+     inkscape:cy="133.23596"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -246,22 +246,22 @@
          sodipodi:role="line"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans Bold'">Not Quite As Basic Layer</tspan></text>
     <rect
-       style="fill:#dde3e8;fill-opacity:1;stroke:#000000;stroke-width:0.54838777;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       id="rect4316"
-       width="267.1926"
+       y="512.80023"
+       x="231.90392"
        height="29.364229"
-       x="231.9039"
-       y="512.80023" />
+       width="129.19229"
+       id="rect4200"
+       style="fill:#dde3e8;fill-opacity:1;stroke:#000000;stroke-width:0.54838789;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.5px;line-height:125%;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="365.27118"
+       x="296.27106"
        y="531.7511"
        id="text4318"
        sodipodi:linespacing="125%"><tspan
          id="tspan4320"
          sodipodi:role="line"
-         x="365.27118"
+         x="296.27106"
          y="531.7511"
          style="font-size:12.5px">Graph layout engine</tspan></text>
     <rect
@@ -380,5 +380,24 @@
          y="451.27231"
          style="font-size:12.5px;text-align:start;text-anchor:start"
          id="tspan4212">specific</tspan></text>
+    <rect
+       style="fill:#dde3e8;fill-opacity:1;stroke:#000000;stroke-width:0.54838789;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4204"
+       width="129.19229"
+       height="29.364229"
+       x="369.90393"
+       y="512.80023" />
+    <text
+       sodipodi:linespacing="125%"
+       id="text4206"
+       y="531.7511"
+       x="434.27106"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.5px;line-height:125%;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-size:12.5px"
+         y="531.7511"
+         x="434.27106"
+         sodipodi:role="line"
+         id="tspan4209">Meta Data Service</tspan></text>
   </g>
 </svg>
