@@ -11,4 +11,4 @@ The following documentation will help get you started with using the Eclipse Lay
 
 # Contents
 
-1. [[The Structure of an ELK|Tool Developers - The Structure of an ELK]]
+1. [[Eclipse Layout Kernel Structure]]
