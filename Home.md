@@ -12,14 +12,11 @@ ready to be used out of the box.
 
 1. [[...tool developers.|Tool Developers]]
     
-    You want to add automatic layout capabilities
-    to the editor / viewer you're developing.
+    You want to add automatic layout capabilities to the editor / viewer you're developing.
 
 1. [[...algorithm developers.|Algorithm Developers]]
     
-    You want to implement your own layout algorithms.
-    Make sure you're already familiar with the documentation for tool developers
-    before starting to read this.
+    You want to implement your own layout algorithms. Make sure you're already familiar with the documentation for tool developers before starting to read this, especially with our [[graph data structure|Graph Data Structure]].
 
 1. [[...ELK contributors.|ELK Contributors]]
     
