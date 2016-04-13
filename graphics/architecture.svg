@@ -13,8 +13,11 @@
    height="744.09448"
    id="svg6864"
    version="1.1"
-   inkscape:version="0.47 r22583"
-   sodipodi:docname="New document 21">
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="architecture.svg"
+   inkscape:export-filename="/Users/cds/Development/ELK/architecture.png"
+   inkscape:export-xdpi="130.21935"
+   inkscape:export-ydpi="130.21935">
   <defs
      id="defs6866">
     <marker
@@ -128,18 +131,18 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1.9002963"
-     inkscape:cx="395.71532"
-     inkscape:cy="418.66914"
+     inkscape:cx="406.95283"
+     inkscape:cy="411.30187"
      inkscape:document-units="px"
-     inkscape:current-layer="layer1"
+     inkscape:current-layer="g8761"
      showgrid="false"
      showguides="true"
      inkscape:guide-bbox="true"
-     inkscape:window-width="1824"
-     inkscape:window-height="951"
+     inkscape:window-width="1280"
+     inkscape:window-height="755"
      inkscape:window-x="0"
-     inkscape:window-y="25"
-     inkscape:window-maximized="0" />
+     inkscape:window-y="640"
+     inkscape:window-maximized="1" />
   <metadata
      id="metadata6869">
     <rdf:RDF>
@@ -237,18 +240,14 @@
          style="fill:#eeeeee;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
       <text
          id="text7413"
-         y="633.33899"
+         y="640.77295"
          x="476.26465"
-         style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:LMSans10;-inkscape-font-specification:LMSans10"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:LMSans10;-inkscape-font-specification:LMSans10;text-align:center;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
          xml:space="preserve"><tspan
-           y="633.33899"
-           x="476.26465"
-           id="tspan7415"
-           sodipodi:role="line">KIELER Infrastructure</tspan><tspan
            id="tspan7417"
-           y="648.33899"
+           y="640.77295"
            x="476.26465"
-           sodipodi:role="line">for Meta Layout</tspan></text>
+           sodipodi:role="line">Eclipse Layout Kernel</tspan></text>
     </g>
     <g
        id="g7967"
@@ -271,7 +270,7 @@
            sodipodi:cy="285.21869"
            sodipodi:rx="21.049349"
            sodipodi:ry="21.049349"
-           d="m 193.65401,285.21869 c 0,11.62523 -9.42412,21.04935 -21.04935,21.04935 -11.62523,0 -21.04935,-9.42412 -21.04935,-21.04935 0,-11.62524 9.42412,-21.04935 21.04935,-21.04935 11.62523,0 21.04935,9.42411 21.04935,21.04935 z" />
+           d="m 193.65401,285.21869 a 21.049349,21.049349 0 0 1 -21.04935,21.04935 21.049349,21.049349 0 0 1 -21.04935,-21.04935 21.049349,21.049349 0 0 1 21.04935,-21.04935 21.049349,21.049349 0 0 1 21.04935,21.04935 z" />
         <path
            transform="matrix(0.40430352,0,0,0.40434745,406.61954,669.37184)"
            sodipodi:type="arc"
@@ -281,7 +280,7 @@
            sodipodi:cy="285.21869"
            sodipodi:rx="21.049349"
            sodipodi:ry="21.049349"
-           d="m 193.65401,285.21869 c 0,11.62523 -9.42412,21.04935 -21.04935,21.04935 -11.62523,0 -21.04935,-9.42412 -21.04935,-21.04935 0,-11.62524 9.42412,-21.04935 21.04935,-21.04935 11.62523,0 21.04935,9.42411 21.04935,21.04935 z" />
+           d="m 193.65401,285.21869 a 21.049349,21.049349 0 0 1 -21.04935,21.04935 21.049349,21.049349 0 0 1 -21.04935,-21.04935 21.049349,21.049349 0 0 1 21.04935,-21.04935 21.049349,21.049349 0 0 1 21.04935,21.04935 z" />
         <path
            style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Mend)"
            d="m 448.74565,755.33548 31.91372,0"
@@ -298,7 +297,7 @@
            sodipodi:cy="285.21869"
            sodipodi:rx="21.049349"
            sodipodi:ry="21.049349"
-           d="m 193.65401,285.21869 c 0,11.62523 -9.42412,21.04935 -21.04935,21.04935 -11.62523,0 -21.04935,-9.42412 -21.04935,-21.04935 0,-11.62524 9.42412,-21.04935 21.04935,-21.04935 11.62523,0 21.04935,9.42411 21.04935,21.04935 z"
+           d="m 193.65401,285.21869 a 21.049349,21.049349 0 0 1 -21.04935,21.04935 21.049349,21.049349 0 0 1 -21.04935,-21.04935 21.049349,21.049349 0 0 1 21.04935,-21.04935 21.049349,21.049349 0 0 1 21.04935,21.04935 z"
            transform="matrix(0.40430352,0,0,0.40434745,370.45065,640.00803)" />
       </g>
       <text
