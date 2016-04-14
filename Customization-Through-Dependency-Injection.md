@@ -26,4 +26,4 @@ The rest of this page tries to give you an idea of what types ELK will request a
 
 * **`IGraphLayoutEngine`**
 
-  Usually bound to the `RecursiveDiagramLayoutEngine`, you will usually not have to provide any special implementations. But you could!
+  Usually bound to the `RecursiveDiagramLayoutEngine`. You will usually not have to provide any special implementations, the reason being that this engine already knows how to invoke layout on hierarchical graphs. But you could!
