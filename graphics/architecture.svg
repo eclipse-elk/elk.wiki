@@ -9,8 +9,8 @@
    xmlns="http://www.w3.org/2000/svg"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="1052.3622"
-   height="744.09448"
+   width="572.89868"
+   height="120.77794"
    id="svg6864"
    version="1.1"
    inkscape:version="0.91 r13725"
@@ -23,15 +23,16 @@
     <marker
        inkscape:stockid="Arrow1Mend"
        orient="auto"
-       refY="0.0"
-       refX="0.0"
+       refY="0"
+       refX="0"
        id="Arrow1Mend"
-       style="overflow:visible;">
+       style="overflow:visible">
       <path
          id="path5402"
-         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
-         style="fill-rule:evenodd;stroke:#000000;stroke-width:1.0pt;marker-start:none;"
-         transform="scale(0.4) rotate(180) translate(10,0)" />
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 Z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         inkscape:connector-curvature="0" />
     </marker>
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
@@ -63,9 +64,10 @@
        style="overflow:visible">
       <path
          id="path3631"
-         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 Z"
          style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
-         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         inkscape:connector-curvature="0" />
     </marker>
     <marker
        inkscape:stockid="Arrow1Lend"
@@ -76,9 +78,10 @@
        style="overflow:visible">
       <path
          id="path7699"
-         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 Z"
          style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
-         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         inkscape:connector-curvature="0" />
     </marker>
     <inkscape:perspective
        id="perspective8690"
@@ -130,11 +133,11 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="1.9002963"
-     inkscape:cx="406.95283"
-     inkscape:cy="411.30187"
+     inkscape:zoom="1.3437124"
+     inkscape:cx="309.70185"
+     inkscape:cy="44.356953"
      inkscape:document-units="px"
-     inkscape:current-layer="g8761"
+     inkscape:current-layer="layer1"
      showgrid="false"
      showguides="true"
      inkscape:guide-bbox="true"
@@ -142,7 +145,11 @@
      inkscape:window-height="755"
      inkscape:window-x="0"
      inkscape:window-y="640"
-     inkscape:window-maximized="1" />
+     inkscape:window-maximized="1"
+     fit-margin-top="2"
+     fit-margin-left="2"
+     fit-margin-right="2"
+     fit-margin-bottom="2" />
   <metadata
      id="metadata6869">
     <rdf:RDF>
@@ -159,16 +166,7 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(0,-308.2677)">
-    <rect
-       style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
-       id="rect9075"
-       width="568.8587"
-       height="117.87635"
-       x="125.24362"
-       y="566.12219"
-       rx="0"
-       ry="0" />
+     transform="translate(-123.39097,-564.63933)">
     <g
        id="g8784"
        transform="translate(-23.070413,60.390241)">
@@ -180,12 +178,12 @@
          height="37.210342"
          width="102.46053"
          id="rect8680-7"
-         style="fill:#eeeeee;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+         style="fill:#eeeeee;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
       <text
          id="text7384"
          y="589.41669"
          x="161.00912"
-         style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:LMSans10;-inkscape-font-specification:LMSans10"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:LMSans10;-inkscape-font-specification:LMSans10;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none"
          xml:space="preserve"><tspan
            y="589.41669"
            x="161.00912"
@@ -203,12 +201,12 @@
          height="37.210342"
          width="102.46053"
          id="rect8680-7-1"
-         style="fill:#eeeeee;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+         style="fill:#eeeeee;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
       <text
          id="text7419"
          y="765.09833"
          x="608.01703"
-         style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:LMSans10;-inkscape-font-specification:LMSans10"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:LMSans10;-inkscape-font-specification:LMSans10;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none"
          xml:space="preserve"><tspan
            y="765.09833"
            x="608.01703"
@@ -217,7 +215,7 @@
     </g>
     <text
        xml:space="preserve"
-       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:normal;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:LMSans10;-inkscape-font-specification:LMSans10"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:normal;font-family:LMSans10;-inkscape-font-specification:LMSans10;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;display:inline;overflow:visible;visibility:visible;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;marker:none;enable-background:accumulate"
        x="262.6488"
        y="634.36725"
        id="text7423"><tspan
@@ -237,7 +235,7 @@
          height="49.117653"
          width="134.70145"
          id="rect8680"
-         style="fill:#eeeeee;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+         style="fill:#eeeeee;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
       <text
          id="text7413"
          y="640.77295"
@@ -258,56 +256,49 @@
          height="72.528229"
          width="82.307236"
          id="rect2816"
-         style="fill:#dde3e8;fill-opacity:1;stroke:#000000;stroke-width:0.54838783;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+         style="fill:#dde3e8;fill-opacity:1;stroke:#000000;stroke-width:0.54838783;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
       <g
          id="g7960">
-        <path
+        <circle
            transform="matrix(0.40430352,0,0,0.40434745,420.23606,640.00803)"
-           sodipodi:type="arc"
-           style="fill:#ffffff;stroke:#000000;stroke-width:2.47325492;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+           style="fill:#ffffff;stroke:#000000;stroke-width:2.47325492;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
            id="path3590-9"
-           sodipodi:cx="172.60466"
-           sodipodi:cy="285.21869"
-           sodipodi:rx="21.049349"
-           sodipodi:ry="21.049349"
-           d="m 193.65401,285.21869 a 21.049349,21.049349 0 0 1 -21.04935,21.04935 21.049349,21.049349 0 0 1 -21.04935,-21.04935 21.049349,21.049349 0 0 1 21.04935,-21.04935 21.049349,21.049349 0 0 1 21.04935,21.04935 z" />
-        <path
+           cx="172.60466"
+           cy="285.21869"
+           r="21.049349" />
+        <circle
            transform="matrix(0.40430352,0,0,0.40434745,406.61954,669.37184)"
-           sodipodi:type="arc"
-           style="fill:#ffffff;stroke:#000000;stroke-width:2.47325492;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+           style="fill:#ffffff;stroke:#000000;stroke-width:2.47325492;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
            id="path3590-0"
-           sodipodi:cx="172.60466"
-           sodipodi:cy="285.21869"
-           sodipodi:rx="21.049349"
-           sodipodi:ry="21.049349"
-           d="m 193.65401,285.21869 a 21.049349,21.049349 0 0 1 -21.04935,21.04935 21.049349,21.049349 0 0 1 -21.04935,-21.04935 21.049349,21.049349 0 0 1 21.04935,-21.04935 21.049349,21.049349 0 0 1 21.04935,21.04935 z" />
+           cx="172.60466"
+           cy="285.21869"
+           r="21.049349" />
         <path
            style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Mend)"
            d="m 448.74565,755.33548 31.91372,0"
-           id="path3623" />
+           id="path3623"
+           inkscape:connector-curvature="0" />
         <path
            style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Mend)"
            d="m 439.8098,755.33548 29.36063,23.40594"
-           id="path4261" />
-        <path
-           sodipodi:type="arc"
-           style="fill:#ffffff;stroke:#000000;stroke-width:2.47325492;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+           id="path4261"
+           inkscape:connector-curvature="0" />
+        <circle
+           style="fill:#ffffff;stroke:#000000;stroke-width:2.47325492;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
            id="path3590"
-           sodipodi:cx="172.60466"
-           sodipodi:cy="285.21869"
-           sodipodi:rx="21.049349"
-           sodipodi:ry="21.049349"
-           d="m 193.65401,285.21869 a 21.049349,21.049349 0 0 1 -21.04935,21.04935 21.049349,21.049349 0 0 1 -21.04935,-21.04935 21.049349,21.049349 0 0 1 21.04935,-21.04935 21.049349,21.049349 0 0 1 21.04935,21.04935 z"
-           transform="matrix(0.40430352,0,0,0.40434745,370.45065,640.00803)" />
+           transform="matrix(0.40430352,0,0,0.40434745,370.45065,640.00803)"
+           cx="172.60466"
+           cy="285.21869"
+           r="21.049349" />
       </g>
       <text
          transform="scale(0.9999457,1.0000543)"
          id="text4449"
          y="740.53314"
          x="445.20847"
-         style="font-size:11.91289234px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+         style="font-style:normal;font-weight:normal;font-size:11.91289234px;font-family:'Bitstream Vera Sans';fill:#000000;fill-opacity:1;stroke:none"
          xml:space="preserve"><tspan
-           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:LMSans9;-inkscape-font-specification:LMSans9"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:LMSans9;-inkscape-font-specification:LMSans9"
            y="740.53314"
            x="445.20847"
            id="tspan4451"
@@ -315,18 +306,18 @@
     </g>
     <text
        xml:space="preserve"
-       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:normal;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:LMSans10;-inkscape-font-specification:LMSans10"
-       x="481.34247"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:normal;font-family:LMSans10;-inkscape-font-specification:LMSans10;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;display:inline;overflow:visible;visibility:visible;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;marker:none;enable-background:accumulate"
+       x="472.53058"
        y="634.36725"
        id="text7423-5"><tspan
          sodipodi:role="line"
          id="tspan7425-9"
-         x="481.34247"
+         x="472.53058"
          y="634.36725"
-         style="font-size:10px">2: Transform graph</tspan></text>
+         style="font-size:10px">2: Call layout algorithm</tspan></text>
     <text
        xml:space="preserve"
-       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:normal;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:LMSans10;-inkscape-font-specification:LMSans10"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:normal;font-family:LMSans10;-inkscape-font-specification:LMSans10;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;display:inline;overflow:visible;visibility:visible;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;marker:none;enable-background:accumulate"
        x="472.60614"
        y="665.77118"
        id="text7423-7"><tspan
@@ -337,7 +328,7 @@
          style="font-size:10px">3: Attach layout results</tspan></text>
     <text
        xml:space="preserve"
-       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:normal;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:LMSans10;-inkscape-font-specification:LMSans10"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:normal;font-family:LMSans10;-inkscape-font-specification:LMSans10;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;display:inline;overflow:visible;visibility:visible;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;marker:none;enable-background:accumulate"
        x="264.90436"
        y="665.77118"
        id="text7423-2"><tspan
@@ -349,18 +340,22 @@
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Mend)"
        d="m 225.89294,638.67725 141.32204,0"
-       id="path8877" />
+       id="path8877"
+       inkscape:connector-curvature="0" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.99999994px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Mend)"
        d="m 369.16007,655.08067 -140.53396,0"
-       id="path8879" />
+       id="path8879"
+       inkscape:connector-curvature="0" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Mend)"
        d="m 451.96324,638.67725 139.10657,0"
-       id="path8881" />
+       id="path8881"
+       inkscape:connector-curvature="0" />
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Mend)"
        d="m 593.38854,655.08067 -139.62312,0"
-       id="path8885" />
+       id="path8885"
+       inkscape:connector-curvature="0" />
   </g>
 </svg>
