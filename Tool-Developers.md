@@ -11,7 +11,10 @@ The rest of this page tries to give you an idea of what each layer contains and 
 
 ## Basic Layer
 
-**Use Case:** 
+> **Use Cases:**
+
+> * People who only want a data structure to represent graphs.
+> * People who want to use a single layout algorithm on flat graphs in a plain Java application.
 
 The basic layer contains the basic core functionality of the Eclipse Layout Kernel:
 
@@ -23,7 +26,9 @@ All of this is pure Java code, and the only library dependencies here are the _E
 
 ## Plain Java Layer
 
-**Use Case:** 
+> **Use Cases:**
+
+> * People who want to use automatic layout in a Java application that is not built on Eclipse.
 
 The plan Java layer mostly adds functionality to execute layout algorithms more easily:
 
@@ -35,7 +40,9 @@ Just like the basic layer, this is pure Java code and completely independent of 
 
 ## Eclipse Layer
 
-**Use Case:** 
+> **Use Cases:**
+
+> * People who want to integrate automatic layout into their Eclipse-based application.
 
 The Eclipse layer integrates automatic layout with Eclipse:
 
