@@ -1,0 +1,3 @@
+All layout algorithms implemented in the Eclipse Layout Kernel can be called directly. To do so, you must have an instance of our KGraph data structure that can be fed to the layout algorithm, which will then compute a layout for the graph's elements.
+
+**Warning:** This is very low-level stuff. Most people will want to use [[the next layer of abstraction|Using Plain Java Layout]], which also works with pure Java applications.
