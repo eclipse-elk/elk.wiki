@@ -34,7 +34,7 @@ The plan Java layer mostly adds functionality to execute layout algorithms more 
 
 1. The layout meta data service. This is where all available layout algorithms and layout properties are registered, to be queried later. The registration is either done manually (pure Java applications) or automatically (through Eclipse extension points).
 
-1. The graph layout engine (`IGraphLayoutEngine` interface). Given a KGraph, graph layout engines provide a more convenient entry point to graph layout by abstracting away from the concrete layout algorithm to be used. In theory, you are free to provide your own, custom graph layout engine. Most people will want to use our single implementation, the `RecursiveGraphLayoutEngine`. Building upon the layout meta data service, it knows how to handle the messy details of running automatic layout on graphs. In particular, it supports _hierarchy_: graphs where nodes can contain graphs themselves.
+1. A robust recursive graph layout engine. Given a KGraph, the recursive graph layout engine provides a more convenient entry point to graph layout by abstracting away from the concrete layout algorithm to be used. In theory, you are free to provide your own, custom graph layout engine, or to call layout algorithms directly. However, building upon the layout meta data service, the recursive graph layout engine knows how to handle the messy details of running automatic layout on graphs. In particular, it supports _hierarchy_: graphs where nodes can contain graphs themselves.
 
 Just like the basic layer, this is pure Java code and completely independent of Eclipse.
 
