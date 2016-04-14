@@ -3,7 +3,7 @@ All layout algorithms implemented in the Eclipse Layout Kernel can be called dir
 **Warning:** This is very low-level stuff. Most people will want to use [[the next layer of abstraction|Using Plain Java Layout]], which also works with pure Java applications.
 
 
-# Layout Providers: The Entry Points to Layout
+# The Entry Point to Layout Algorithms
 
 When using layout algorithms directly, the central most important type you will deal with is the `AbstractLayoutProvider` class. A layout provider basically consists of three methods:
 
