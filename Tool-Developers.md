@@ -15,6 +15,7 @@ The rest of this page tries to give you an idea of what each layer contains and 
 
 > * People who only want a data structure to represent graphs.
 > * People who want to use a single layout algorithm on flat graphs in a plain Java application.
+> * Actually... Use the plain Java layer.
 
 The basic layer contains the basic core functionality of the Eclipse Layout Kernel:
 
