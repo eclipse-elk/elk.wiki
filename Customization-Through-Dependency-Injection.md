@@ -4,18 +4,26 @@ If you have not used dependency injection yet: ELK will ask the injector to retr
 
 The rest of this page tries to give you an idea of what types ELK will request and when you may want to change to different implementations.
 
-# Important Types
+# Absolutely Necessary
 
 * **`IDiagramLayoutConnector`**
 
   This is the one interface you will definitely want to implement. Your connector will tell ELK how to turn your diagrams into a KGraph that ELK knows how to work with. Also, your connector knows how to apply the computed layout information back to your diagram.
 
-* **`DiagramLayoutEngine`**
+# Nice to Have
 
-* **`LayoutConfigurationManager`**
-
-* **`IGraphLayoutEngine`**
+* **`ILayoutConfigurationStore.Provider`**
 
 * **`Provider<LayoutOptionValidator>`**
 
-* **`ILayoutConfigurationStore.Provider`**
+# Not That Important
+
+* **`LayoutConfigurationManager`**
+
+* **`DiagramLayoutEngine`**
+
+  The diagram layout engine provides static methods as entry points to layout. Those static methods use your injector to obtain a diagram layout engine instance. You will usually not feel the need to do so, though.
+
+* **`IGraphLayoutEngine`**
+
+  Usually bound to the `RecursiveDiagramLayoutEngine`, you will usually not have to provide any special implementations. But you could!
