@@ -51,4 +51,4 @@ The Eclipse layer integrates automatic layout with Eclipse:
 
 1. Diagram layout engine. Just like the graph layout engine provided an easy entry point to automatic layout on a KGraph, diagram layout engines provide an easy entry point to automatic layout given... well, _something you want laid out_, pretty much. The diagram layout engines uses the registered layout setups to find out if any of them knows how to turn that _something_ into a KGraph and run automatic layout on it. This is the highest-level abstraction ELK provides.
 
-The advanced layer is where Eclipse dependencies come in.
+The advanced layer is where Eclipse dependencies come in. Everything in here is highly customisable through dependency injection.
