@@ -2,7 +2,7 @@
 * [[Graph Data Structure]]
   * [[Coordinate System]]
   * [[Layout Properties]]
-* [[Using Layout Algorithms Directly]]
+* [[Using Algorithms Directly]]
 * [[Using Plain Java Layout]]
 * [[Using Eclipse Layout]]
 
