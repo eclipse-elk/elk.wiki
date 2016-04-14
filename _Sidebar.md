@@ -7,6 +7,7 @@
 * [[Using Plain Java Layout]]
   * [[Required Libraries]]
 * [[Using Eclipse Layout]]
+  * [[Customization With Dependency Injection]]
 
 **[[Algorithm Developers]]**
 * [[Creating New Algorithms]]
