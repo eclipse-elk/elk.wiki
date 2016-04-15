@@ -14,6 +14,10 @@ The rest of this page tries to give you an idea of what types ELK will request a
 
 * **`ILayoutConfigurationStore.Provider`**
 
+  ELK's _Layout View_ allows users to configure layout properties for diagram elements. The layout view needs to know how to actually apply and possibly persist property settings for each element. This is what a `ILayoutConfigurationStore` does. Each configuration store is responsible for a single diagram element. The `ILayoutConfigurationStore.Provider` knows how to retrieve the configuration store for a given element.
+
+  Not every application will want to add support for the layout view. In fact, it can be argued that layout should just work instead of overwhelming the user with too many cryptic options. If you do not need the layout view, you do not need to supply an implementation of `ILayoutConfigurationStore.Provider`.
+
 * **`Provider<LayoutOptionValidator>`**
 
 # Not That Important
