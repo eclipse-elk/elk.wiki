@@ -20,6 +20,8 @@ The rest of this page tries to give you an idea of what types ELK will request a
 
 * **`LayoutConfigurationManager`**
 
+* **`LayoutPropertySourceProvider`**
+
 * **`DiagramLayoutEngine`**
 
   The diagram layout engine provides static methods as entry points to layout. Those static methods use your injector to obtain a diagram layout engine instance, which you can use to return a specialized subclass. You will usually not feel the need to do so, though.
