@@ -22,8 +22,8 @@ The rest of this page tries to give you an idea of what types ELK will request a
 
 * **`DiagramLayoutEngine`**
 
-  The diagram layout engine provides static methods as entry points to layout. Those static methods use your injector to obtain a diagram layout engine instance. You will usually not feel the need to do so, though.
+  The diagram layout engine provides static methods as entry points to layout. Those static methods use your injector to obtain a diagram layout engine instance, which you can use to return a specialized subclass. You will usually not feel the need to do so, though.
 
 * **`IGraphLayoutEngine`**
 
-  Usually bound to the `RecursiveDiagramLayoutEngine`. You will usually not have to provide any special implementations, the reason being that this engine already knows how to invoke layout on hierarchical graphs. But you could!
+  Bound to the `RecursiveDiagramLayoutEngine` by default. You will usually not have to provide any special implementations, the reason being that this engine already knows how to invoke layout on hierarchical graphs. But you could!
