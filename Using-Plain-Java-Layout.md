@@ -4,4 +4,37 @@ While layout algorithms [[can be called directly|Using Algorithms Directly]], it
 
 1. Most importantly, as graphs get more complex there are more and more details to be aware of when executing layout. This is especially true for compound graphs: graphs with nodes that contain further graphs themselves.
 
-The best way to invoke automatic layout is through a fully-fledged implementation of `IGraphLayoutEngine`. ELK provides a convenient implementation: the `RecursiveGraphLayoutEngine`.
+The best way to invoke automatic layout is through a fully-fledged implementation of `IGraphLayoutEngine`. ELK provides a convenient implementation: the `RecursiveGraphLayoutEngine`. But before we can explain that, we need to provide a big of background regarding the `LayoutMetaDataService`.
+
+
+# The Layout Meta Data Service
+
+To know about which layout algorithms and layout properties are available, ELK keeps a central registry of layout meta data: the `LayoutMetaDataService`. The recursive graph layout engine looks at which layout algorithm should layout a given part of the layout graph and uses the meta data service to obtain an instance of that algorithm.
+
+When running in an Eclipse context, the meta data service is magically populated. In a plain Java application, you will have to populate the service yourself. Layout meta data are provided by `ILayoutMetaDataProvider`s. What you need to do is to obtain an instance of each relevant meta data provider and register it with the meta data service.
+
+You will always want to register our core layout definitions defined in `CoreOptions`:
+
+```java
+LayoutMetaDataService service = LayoutMetaDataService.getInstance();
+service.registerLayoutMetaDataProvider(new CoreOptions());
+```
+
+This will give you access to our most basic layout algorithms: _Fixed Layout_, _Box Layout_, and _Random Layout_ (at the time of writing). To use more layout algorithms, you will have to find the algorithm's implementation of `ILayoutMetaDataProvider` and register that. For example, using _ELK Layered_ requires the following registration:
+
+```java
+service.registerLayoutMetaDataProvider(new LayeredOptions());
+```
+
+
+# Using the Recursive Graph Layout Engines
+
+When using the recursive graph layout engine, there is exactly one important method to be aware of:
+
+```java
+void layout(KNode layoutGraph, IElkProgressMonitor progressMonitor);
+```
+
+This method provides the entry point to automatic layout and applies the layout algorithms as configured in the layout graph (more details below). To get everything working, follow these steps after you have populated the layout meta data service:
+
+**TODO: Write this section.**
