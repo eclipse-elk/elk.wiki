@@ -37,4 +37,10 @@ void layout(KNode layoutGraph, IElkProgressMonitor progressMonitor);
 
 This method provides the entry point to automatic layout and applies the layout algorithms as configured in the layout graph (more details below). To get everything working, follow these steps after you have populated the layout meta data service:
 
-**TODO: Write this section.**
+1. Create a KGraph to be laid out (see our [[graph documentation|Graph Data Structure]] for how to do so). The KGraph will be based on the diagram you want your application to display.
+
+1. Configure which layout algorithm should be used to layout your graph and how the layout algorithm should layout your graph by setting [[layout properties|Layout Properties]] on the graph's elements. Check the documentation of the layout algorithm you want to use for which layout properties it supports and what they do, exactly.
+
+1. Obtain an instance of `RecursiveGraphLayoutEngine` and call its `layout(...)` method. Pass it the graph to be laid out as well as a progress monitor to track progress. The progress monitor will allow users to see how long layout will take and to cancel the operation. If you do not care to provide your own progress monitor, simply use `BasicProgressMonitor`, which is our default implementation. Once the `layout(...)` method returns, the result will be stored in the layout-related fields of the graph.
+
+1. Either keep the graph layout engine around to be used again or throw it away.
