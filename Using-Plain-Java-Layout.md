@@ -13,16 +13,10 @@ To know about which layout algorithms and layout properties are available, ELK k
 
 When running in an Eclipse context, the meta data service is magically populated. In a plain Java application, you will have to populate the service yourself. Layout meta data are provided by `ILayoutMetaDataProvider`s. What you need to do is to obtain an instance of each relevant meta data provider and register it with the meta data service.
 
-You will always want to register our core layout definitions defined in `CoreOptions`:
+One such meta data provider is always automatically registered: `CoreOptions`. This will give you access to our most basic layout algorithms: _Fixed Layout_, _Box Layout_, and _Random Layout_ (at the time of writing). To use more layout algorithms, you will have to find the algorithm's implementation of `ILayoutMetaDataProvider` and register that. For example, using _ELK Layered_ requires the following registration:
 
 ```java
 LayoutMetaDataService service = LayoutMetaDataService.getInstance();
-service.registerLayoutMetaDataProvider(new CoreOptions());
-```
-
-This will give you access to our most basic layout algorithms: _Fixed Layout_, _Box Layout_, and _Random Layout_ (at the time of writing). To use more layout algorithms, you will have to find the algorithm's implementation of `ILayoutMetaDataProvider` and register that. For example, using _ELK Layered_ requires the following registration:
-
-```java
 service.registerLayoutMetaDataProvider(new LayeredOptions());
 ```
 
