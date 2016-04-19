@@ -1,0 +1,1 @@
+To represent graphs that should be laid out, the Eclipse Layout Kernel provides a robust EMF-based data structure. This structure is scheduled to be changed soon. Once that change is complete, we will provide more documentation here. Until that time, however, please refer [to our old documentation](http://rtsys.informatik.uni-kiel.de/confluence/x/U4EN).
