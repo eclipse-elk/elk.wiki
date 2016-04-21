@@ -7,7 +7,10 @@ Implementing your own layout algorithm basically consists of the following steps
 1. Create and register an `elkm` file that describes your algorithm and its support of layout properties.
 1. Implement your algorithm, updating the `elkm` file along the way.
 
-Use the navigation bar to the right to work your way through each of these steps.
+Note that we have deliberately left out the "pulling your hair out while trying to figure out which wretched detail of your complicated algorithm causes it to fail spectacularly."
 
 **Before you start:**
 This section assumes that you have basic knowledge of how the _Eclipse Layout Kernel_ works. You should at least have worked through the [[Graph Data Structure]] and [[Using Algorithms Directly]] sections.
+
+**Once you are ready to start:**
+Use the navigation bar to the right to work your way through each of those steps.
