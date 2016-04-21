@@ -114,8 +114,15 @@ While [[this section of our documentation|Layout Properties]] describes what la
     // which caused all layout option IDs to change.
     legacyIds the.first.old.id.of.our.option,
               the.second.old.id.of.our.option
+    
+    // Some layout options only make sense if another option has a certain
+    // value. Add a 'requires' declaration to each such dependency.
+    requires some.other.layout.option.id == 42
 }
 ```
+
+Let's go through what the sample code didn't explain:
+
 
 ### Grouping Layout Options
 
