@@ -1,0 +1,40 @@
+As described [[in other parts of the documentation|Using Plain Java Layout]], the _Eclipse Layout Kernel_ relies on metadata about all available layout algorithms and the layout properties they support. Supplying metadata for your layout algorithm is done by writing an _ELK Metadata File_ in our textual metadata language. The file is used by the ELK SDK to generate an `ILayoutMetaDataProvider` that knows how to register your algorithm's metadata with ELK and which contains definitions for your layout algorithm to access all layout properties it supports.
+
+This page explains how to do so. (Imagine the guy that narrates action film trailers reading the previous sentence to make it that much more compelling.)
+
+
+# Creating and Registering Your Metadata File
+
+Follow these steps to add a metadata file to your layout algorithm project:
+
+1. Right-click your project's base package (which should have the same name as your plug-in project), and click _New - File_.
+1. Give your file a sensible name (which is usually the name of your algorithm), and add the file extension `.elkm`. Click _Finish_.
+1. If Eclipse asks you whether you want to add the _Xtext nature_ to your project, click _Yes_.
+1. The ELK SDK needs some basic information in your file to generate your `ILayoutMetaDataProvider`:
+    ```
+    package package.the.elkm.file.is.in
+    
+    bundle {
+        // Change the following line according to what you want the
+        // package and name of your meta data provider to be
+        class properties.AwesomeOptions
+    }
+    ```
+    See below for details on what this is doing.
+1. Open the `MANIFEST.MF` file, located in your plug-in's `META_INF` folder. The _Plug-in Manifest Editor_ will open up, which is divided into several pages that you can switch between using the controls at the bottom of the editor.
+1. Open the editor's _Extensions_ tab.
+1. Click the _Add..._ button, look for the `org.eclipse.elk.core.layoutProviders` extension point and click _Finish_.
+1. The editor now shows the extension point in the list. Right-click the list entry and select _New - provider_.
+1. Select the new entry and configure the _class_ attribute on the right to point to your new `ILayoutMetaDataProvider` that was generated for you by the ELK SDK.
+1. Save and close the editor.
+
+
+# The Metadata Language
+
+## Bundle Information
+
+## Properties
+
+## Algorithms
+
+## Categories
