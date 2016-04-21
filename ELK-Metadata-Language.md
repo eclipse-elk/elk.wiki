@@ -49,12 +49,33 @@ The basic layout of an `elkm` file looks something like this:
 <metadata declarations>
 ```
 
-The package declaration and imports section work the same way as they do in Java. The rest of this page will walk you through the other parts.
+The package declaration and imports section work the same way as they do in Java: the package declaration indicates where the metadata file lies, and the imports import classes used in the file's declarations.The rest of this page will walk you through the remaining parts.
 
 **Note:** Feel free to use comments. The metadata language supports Java-style single-line comments (`//`) and multi-line comments (`/* */`).
 
 
 ## Bundle Information
+
+To be able to turn your metadata file into an `ILayoutMetaDataProvider`, ELK needs some basic information. This is what the bundle information section is all about. Here's what it would look like for a typical metadata file:
+
+```
+/**
+ * An optional bunch of Javadoc that will end up as the Javadoc for the
+ * generated class.
+ */
+bundle {
+    // The sub-package and name of the ILayoutMetaDataProvider that will be
+    // generated for you. This is required for the generation process to
+    // work.
+    class properties.AwesomeOptions
+
+    // A prefix that will automatically be added to the IDs of new layout
+    // options declared in this metadata file. To save your a bit of typing.
+    // Not strictly required, but hey... why not use it?!
+    idPrefix org.eclipse.elk.awesome
+}
+```
+
 
 ## Properties
 
