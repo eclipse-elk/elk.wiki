@@ -79,6 +79,45 @@ bundle {
 
 ## Options
 
+While [[this section of our documentation|Layout Properties]] describes what layout properties are and how to use them, this section focusses on how to make their mere existence known to the world. Doing so will cause the ELK SDK to generate `IProperty` constants in your generated `ILayoutMetaDataProvider` that you can use as described [[in the aforementioned piece of documentation|Layout Properties]]. An option declaration can become rather complex, so here's what it generally looks like (we will go into the missing details below):
+
+```
+<deprecated> <modifier> option <option name> : <type> {
+    // A user-readable label for the layout option
+    label "Wobblyness Factor"
+
+    // A short user-readable description
+    description
+        "Controls the overall wobblyness of edges when connected
+         to wobbles."
+
+    // An optional default value used when the option is not configured
+    // for a given graph. Of course, the given expression must evaluate
+    // to the layout option's type as specified above.
+    default = Direction.UNDEFINED
+
+    // Optional lower and upper bounds option values must satisfy to be
+    // valid. These must be comparable to the layout option's type as
+    // specified above.
+    lowerBound = 3
+    upperBound = 5
+
+    // Which graph elements the option can be meaningfully applied to.
+    targets <targets>
+
+    // An optional list of an arbitrary number of alternate IDs your
+    // layout option should be accessible under. You should probably
+    // not use this. We introduced this feature to ease the process of
+    // transitioning when our project became the Eclipse Layout Kernel,
+    // which caused all layout option IDs to change.
+    legacyIds the.first.old.id.of.our.option,
+              the.second.old.id.of.our.option
+}
+```
+
+### Grouping Layout Options
+
+
 ## Algorithms
 
 ## Categories
