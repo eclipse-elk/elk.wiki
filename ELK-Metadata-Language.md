@@ -82,11 +82,13 @@ bundle {
 While [[this section of our documentation|Layout Properties]] describes what layout properties are and how to use them, this section focusses on how to make their mere existence known to the world. Doing so will cause the ELK SDK to generate `IProperty` constants in your generated `ILayoutMetaDataProvider` that you can use as described [[in the aforementioned piece of documentation|Layout Properties]]. An option declaration can become rather complex, so here's what it generally looks like (we will go into the missing details below):
 
 ```
-<deprecated> <modifier> option <option name> : <type> {
+// The option's ID, appended to the idPrefix declared in the bundle information
+<deprecated> <modifier> option myLayoutOptionId : <type> {
     // A user-readable label for the layout option
     label "Wobblyness Factor"
 
-    // A short user-readable description
+    // A short user-readable description. This will also become the property
+    // constant's Javadoc comment.
     description
         "Controls the overall wobblyness of edges when connected
          to wobbles."
