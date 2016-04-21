@@ -71,14 +71,28 @@ bundle {
 
     // A prefix that will automatically be added to the IDs of new layout
     // options declared in this metadata file. To save your a bit of typing.
-    // Not strictly required, but hey... why not use it?!
+    // Not strictly required, but highly recommended.
     idPrefix org.eclipse.elk.awesome
 }
 ```
 
 
-## Properties
+## Options
 
 ## Algorithms
 
 ## Categories
+
+Each layout algorithm can be assigned to a layout algorithm category. The categorization is for example used by the layout algorithm selection dialog or the documentation. While ELK already provides a number of predefined categories, this is how you would define your own:
+
+```
+// The category's ID, appended to the idPrefix declared in the bundle information
+category awesome {
+    // A short category label that can be shown to users.
+    label "Awesome Algorithms"
+
+    description
+        "A not-too-long but totally meaningful description of what this category
+         of layout algorithms is all about. Will be shown to users."
+}
+```
