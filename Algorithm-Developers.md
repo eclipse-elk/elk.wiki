@@ -1,0 +1,13 @@
+While the layout algorithms implemented in ELK already cover a wide range of layout styles, your particular application may have more specific requirements. In these cases, it may become necessary to implement your own layout algorithm, which is what this part of the documentation is all about.
+
+Implementing your own layout algorithm basically consists of the following steps:
+
+1. Install the _Eclipse Layout Kernel SDK_ into your Eclipse development environment.
+1. Create and configure a new Eclipse plug-in project.
+1. Create and register an `elkm` file that describes your algorithm and its support of layout properties.
+1. Implement your algorithm, updating the `elkm` file along the way.
+
+Use the navigation bar to the right to work your way through each of these steps.
+
+**Before you start:**
+This section assumes that you have basic knowledge of how the _Eclipse Layout Kernel_ works. You should at least have worked through the [[Graph Data Structure]] and [[Using Algorithms Directly]] sections.
