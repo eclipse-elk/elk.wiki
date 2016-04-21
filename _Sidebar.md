@@ -1,5 +1,5 @@
 **[[Tool Developers]]**
-* [[Downloads]]
+* [Downloads](https://www.eclipse.org/elk/downloads.php)
 * [[Graph Data Structure]]
   * [[Coordinate System]]
   * [[Layout Properties]]
