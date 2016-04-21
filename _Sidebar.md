@@ -11,7 +11,7 @@
 **[[Algorithm Developers]]**
 * [[Getting Eclipse Ready]]
 * [[Creating a New Project]]
-* [[Registering Your Algorithm's Metadata]]
+* [[ELK Metadata Language]]
 * [[Implementing Your Algorithm]]
 
 **[[ELK Contributors]]**
