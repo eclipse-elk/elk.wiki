@@ -31,6 +31,29 @@ Follow these steps to add a metadata file to your layout algorithm project:
 
 # The Metadata Language
 
+The ELK metadata language contains everything you need to make the following information available to ELK:
+
+* Which layout algorithms your plug-in provides, and which classes implement them.
+* Which layout options your plug-in contributes, and which layout options your algorithms support.
+* Which layout algorithm categories your plug-in contributes, and which of them your algorithms belong to.
+
+The basic layout of an `elkm` file looks something like this:
+
+```
+<package declaration>
+
+<imports section>
+
+<bundle information>
+
+<metadata declarations>
+```
+
+The package declaration and imports section work the same way as they do in Java. The rest of this page will walk you through the other parts.
+
+**Note:** Feel free to use comments. The metadata language supports Java-style single-line comments (`//`) and multi-line comments (`/* */`).
+
+
 ## Bundle Information
 
 ## Properties
