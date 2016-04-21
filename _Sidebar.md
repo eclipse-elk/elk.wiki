@@ -9,7 +9,9 @@
   * [[Customization Through Dependency Injection]]
 
 **[[Algorithm Developers]]**
-* [[Creating New Algorithms]]
-* [[Registering Algorithms and Options]]
+* [[Getting Eclipse Ready]]
+* [[Creating a New Project]]
+* [[Registering Your Algorithm's Metadata]]
+* [[Implementing Your Algorithm]]
 
 **[[ELK Contributors]]**
