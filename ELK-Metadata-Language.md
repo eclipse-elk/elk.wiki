@@ -124,9 +124,37 @@ While [[this section of our documentation|Layout Properties]] describes what la
 Let's go through what the sample code didn't explain:
 
 * `<deprecated>`
+
+    Prepending the option declaration with the `deprecated` keyword will mark the generated property constant as being deprecated in its Javadoc comment.
+
 * `<modifier>`
+
+    Option declarations support the following modifiers, of which one can be used:
+
+    Modifier       | Meaning
+    --------       | -------
+    `advanced`     | Advanced layout options are not shown in the _Layout_ view by default. The user has to explicitly instruct the view to show advanced layout options.
+    `programmatic` | Programmatic layout options are not shown in the _Layout_ view at all, but only set through programmatic layout configuration. The reason is often that they are either highly specialized, or that values of their data type cannot be properly entered in the layout view.
+    `output`       | Output options are not really layout options at all, but are used by layout algorithms to annotate the input graph with further layout information that could not be returned otherwise. Not being input options at all, these options are of course not shown in the layout view.
+    `global`       | A layout option that is global can be understood as a layout option that guides ELK's implementation of the layout process rather than influencing what a single layout algorithm does. You should not need to declare global options.
+
 * `<type>`
+
+    The data type of a layout option. This can be any valid and visible Java type. Note that primitive types will be replaced by their object counterparts (for example, `int` will become `Integer`).
+
 * `<targets>`
+
+    Defines which graph elements a layout option can meaningfully be applied to. This mainly influences which layout options the _Layout_ view shows depending on the currently selected diagram element. An option can have zero or more targets, defined as a comma-separated list. The following are valid targets:
+
+    Target    | Meaning
+    ------    | -------
+    `parents` | The option makes sense for nodes that contain further nodes themselves (_parent nodes_).
+    `nodes`   | The option makes sense for nodes (which also includes parent nodes).
+    `edges`   | The option makes sense for edges.
+    `ports`   | The option makes sense for ports.
+    `labels`  | The option makes sense for labels.
+
+    Note that there is nothing that stops programmers from setting a port option on a node. All you are saying with your declaration is that doing so won't make any difference because you will only interpret the option when it is set on ports.
 
 
 ### Grouping Layout Options
