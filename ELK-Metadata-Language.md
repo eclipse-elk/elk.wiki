@@ -222,11 +222,11 @@ algorithm algorithmid(TheAlgorithmClass) {
 Two details deserve more explanation:
 
 * `features`
-
+    
     This is a comma-separated list of structural graph features that an algorithm explicitly supports. Most of these declarations are purely informational, but graph layout engines might decide to change the layout graph passed to your algorithm depending on whether it supports the original graph's features or not. At the time of writing, these are the possible graph features:
 
-    Feature             | Meaning
-    -------             | -------
+    Feature   | Meaning
+    ------    | -------
     `clusters`          | **TODO: Document**
     `compound`          | Whether an algorithm supports the layout of hierarchical graphs. If it does not, the ELK graph layout engine will only ever give the algorithm a single level of hierarchy to be laid out at a time, regardless of what the user requests.
     `disconnected`      | Whether an algorithm has explicit support for disconnected components (groups of nodes without connection to other groups of nodes).
