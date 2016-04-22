@@ -8,14 +8,10 @@
 * [[Using Eclipse Layout]]
   * [[Customization Through Dependency Injection]]
 
-***
-
 **[[Algorithm Developers]]**
 * [[Getting Eclipse Ready]]
 * [[Creating a New Project]]
 * [[ELK Metadata Language]]
 * [[Implementing Your Algorithm]]
-
-***
 
 **[[ELK Contributors]]**
