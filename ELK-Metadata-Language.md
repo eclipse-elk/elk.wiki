@@ -159,6 +159,16 @@ Let's go through what the sample code didn't explain:
 
 ### Grouping Layout Options
 
+Everyone likes things to be neat and tidy. Well, alright, _we_ like things to be neat and tidy, which is why related options can be grouped together:
+
+```
+group thegroupname {
+    // Your options and nested groups go here
+}
+```
+
+Groups do not just make the metadata file more readable, but also have an effect on the identifiers of your options: all the names of groups your options are in will be placed between the option ID prefix and the option's actual name, thus reflecting the grouping in option IDs as well.
+
 
 ## Algorithms
 
