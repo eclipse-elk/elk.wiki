@@ -123,6 +123,11 @@ While [[this section of our documentation|Layout Properties]] describes what la
 
 Let's go through what the sample code didn't explain:
 
+* `<deprecated>`
+* `<modifier>`
+* `<type>`
+* `<targets>`
+
 
 ### Grouping Layout Options
 
