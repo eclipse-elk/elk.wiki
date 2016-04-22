@@ -170,8 +170,6 @@ group thegroupname {
 Groups do not just make the metadata file more readable, but also have an effect on the identifiers of your options: all the names of groups your options are in will be placed between the option ID prefix and the option's actual name, thus reflecting the grouping in option IDs as well.
 
 
-## Algorithms
-
 ## Categories
 
 Each layout algorithm can be assigned to a layout algorithm category. The categorization is for example used by the layout algorithm selection dialog or the documentation. While ELK already provides a number of predefined categories, this is how you would define your own:
@@ -187,3 +185,53 @@ category awesome {
          of layout algorithms is all about. Will be shown to users."
 }
 ```
+
+
+## Algorithms
+
+Of course, everything we have done so far was simply in support of the main act: declaring the layout algorithms you have worked hard to develop (just to find out that there's hundreds of little details you got wrong; we've been there...). Here's what an algorithm declaration looks like:
+
+```
+// The algorithm's ID, together with a subclass of AbstractLayoutProvider
+// that implements the algorithm (may have to be imported in the imports
+// section at the start of the file).
+algorithm algorithmid(TheAlgorithmClass) {
+    // User-readable short name for the algorithm
+    label "Excellent Algorithm"
+
+    description
+        "A brief and completely sensible description of what this algorithm
+         does. Will be shown to users."
+
+    // Optional path to an image that provides a preview of the kinds of
+    // layouts this algorithm will produce. Relative to the plug-in's
+    // root folder.
+    preview path/to/preview/image.png
+
+    // Optional ID of a category of layout algorithms this algorithm belongs to.
+    category the.category.id
+
+    // List of graph features this algorithm explicitly supports (see below)
+    features <features>
+
+    // Declarations for each layout option this algorithm supports (see below)
+    <supportedOptions>
+}
+```
+
+Two details deserve more explanation:
+
+* `features`
+
+    This is a comma-separated list of structural graph features that an algorithm explicitly supports. Most of these declarations are purely informational, but graph layout engines might decide to change the layout graph passed to your algorithm depending on whether it supports the original graph's features or not. At the time of writing, these are the possible graph features:
+
+    Feature             | Meaning
+    -------             | -------
+    `clusters`          | **TODO: Document**
+    `compound`          | Whether an algorithm supports the layout of hierarchical graphs. If it does not, the ELK graph layout engine will only ever give the algorithm a single level of hierarchy to be laid out at a time, regardless of what the user requests.
+    `disconnected`      | Whether an algorithm has explicit support for disconnected components (groups of nodes without connection to other groups of nodes).
+    `edge_labels`       | Whether an algorithm knows how to place edge labels or not. A graph layout engine may decide to run a post-processing on your algorithm's result to place edge labels afterwards.
+    `inside_self_loops` | Whether an algorithm supports routing a self loop through the inside of a node instead of around it.
+    `multi_edges`       | Whether an algorithm supports edges that have the same source and target.
+    `ports`             | Whether an algorithm supports edges connected to nodes through explicit ports.
+    `self_loops`        | Whether an algorithm supports self loops (edges that connect a node to itself).
