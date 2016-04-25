@@ -11,7 +11,11 @@ However many classes a layout algorithm consists of, it always provides one entr
 void layout(KNode layoutGraph, IElkProgressMonitor progressMonitor);
 ```
 
-The `layoutGraph` parameter defines the layout problem to be solved and will be annotated by your algorithm with the resulting coordinates. The `progressMonitor` parameter should be used to track progress and check if the user wants to cancel the layout operation.
+Let's go through the parameters in reverse order (because!). The `progressMonitor` parameter should be used to track progress and check if the user wants to cancel the layout operation. Actually canceling when the user wants to cancel is one of those features that will help your software stand out from many other programs, so take this opportunity to shine!
+
+The `layoutGraph` parameter is more important, however. It defines the layout problem your algorithm should solve, in several ways. First, it defines the structure of the graph to be laid out: which nodes exist, how are they connected, and so on. Second, each graph element can have [[layout properties|Layout Properties]] attached to it that are supposed to influence what your layout algorithm does with them. And third, each element may have pre-existing [[coordinates or bend points|Coordinate System]] associated with it that your algorithm may want to make use of. Those existing coordinates will be overwritten by your algorithm to hold the new, computed coordinates.
+
+Note that the layout graph may contain nodes that themselves contain further nodes. By default, layout algorithms are only supposed to compute coordinates for the direct children of the `layoutGraph` and then set the size for the `layoutGraph` itself. However, if your layout algorithm supports hierarchical layout, and if hierarchical layout is requested (which is done through the `CoreOptions.HIERARCHY_HANDLING` layout option), you will also compute coordinates for children of children.
 
 There are two more methods your algorithm can, but does not have to implement:
 
@@ -24,8 +28,3 @@ There are two more methods your algorithm can, but does not have to implement:
 * `void dispose();`
 
     Called before your `AbstractLayoutProvider` subclass is thrown towards the garbage collector.
-
-
-# Accessing Layout Options
-
-
