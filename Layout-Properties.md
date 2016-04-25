@@ -21,15 +21,17 @@ The most important implementation of `IProperty` is the `Property` class. Chance
 
 ## Property Holders
 
-Classes that implement `IPropertyHolder` are basically maps from `IProperty` objects to property values. All graph elements are usually annotated with an instance of `KLayoutData`, which implements the `IPropertyHolder` interface. To get hold of the properties of a graph element, use code such as this:
+Classes that implement `IPropertyHolder` are basically maps from properties (described by `IProperty` instances) to property values (objects whose type depends on the property). All graph elements are usually annotated with an instance of `KLayoutData`, which implements the `IPropertyHolder` interface (this will actually change with the upcoming iteration of our graph data structure, in which all elements are `IPropertyHolders` themselves, which will make working with them a lot easier). Thus, every graph element has properties associated with it.
 
-```java
-KGraphElement graphElement = ...;
-KLayoutData layoutData = graphElement.getData(KLayoutData.class);
-boolean debugMode = layoutData.getProperty(CoreOptions.DEBUG_MODE);
-```
+Here's one more detail that will become interesting when we talk about retrieving property values. We just said that property holders are maps from properties to property values. But if properties are described by `IProperty` instances, why not simply say that property holders map `IProperty` instances to property values? To answer that question we have to return to what actually identifies a property: its identifier. Accordingly, if multiple `IProperty` instances share the same identifier, they effectively describe the same property and are treated by property holders as such. Why this is important will become clearer once we get around to retrieving property values below.
 
-Of course, since `IProperty` is a generic type, there is no explicit type casting involved here. Also, if the `CoreOptions.DEBUG_MODE` property is not set on `layoutData`, the `getProperty(...)` method will simply return the property's default value, which in this case is `false`.
+
+# Working With Properties
+
+There are two aspects of working with properties: accessing them (which is what both users and developers of layout algorithms usually do) and defining properties (which is what developers of layout algorithms sometimes do).
+
+
+## Setting Property Values
 
 To set a property's value on a property holder, use this code:
 
@@ -38,3 +40,49 @@ KGraphElement graphElement = ...;
 KLayoutData layoutData = graphElement.getData(KLayoutData.class);
 layoutData.setProperty(CoreOptions.DEBUG_MODE, true);
 ```
+
+Note that the available property objects used to set property values are 
+
+
+## Retrieving Property Values
+
+To get hold of the properties of a graph element, use code such as this:
+
+```java
+KGraphElement graphElement = ...;
+KLayoutData layoutData = graphElement.getData(KLayoutData.class);
+boolean debugMode = layoutData.getProperty(CoreOptions.DEBUG_MODE);
+```
+
+Of course, since `IProperty` is a generic type, there is no explicit type casting involved here. Also, if the `CoreOptions.DEBUG_MODE` property is not set on `layoutData`, the `getProperty(...)` method will simply return the property's default value, which in this case is `false`. Why is it `false`, though? Where does the default value come from?
+
+When the `getProperty(...)` method determines that the property whose value it should retrieve is not actually configured, it asks the passed `IProperty` instance for the default value to be returned. This has an important consequence. Consider the following code:
+
+```java
+IProperty<Boolean> falseDefault = new Property<>(
+    "an.excellent.example.property",
+    false);
+IProperty<Boolean> trueDefault = new Property<>(
+    "an.excellent.example.property",
+    true);
+
+// Setting the property value to null effectively undefines the
+// property for the property holder
+propertyHolder.setProperty(falseDefault, null);
+System.out.println(propertyHolder.getProperty(falseDefault));
+propertyHolder.setProperty(falseDefault, null);
+System.out.println(propertyHolder.getProperty(trueDefault));
+```
+
+This code will produce the following output:
+
+```
+false
+true
+```
+
+This means that you can define multiple `IProperty` instances that describe the same property, but with different default values. That seems like an inconsistency, but it has an important reason. The layout options known to the Eclipse Layout Kernel are registered with the `LayoutMetaDataService`. Most are registered with a global default value. Layout algorithms declare which of those options they support, and in doing so can override that default value. Accordingly, they need their own `IProperty` instance with their own default value to retrieve property values. Which instance is used to set the property value does not matter, though.
+
+
+# Defining Properties
+
