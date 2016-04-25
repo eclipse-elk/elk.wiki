@@ -192,10 +192,8 @@ category awesome {
 Of course, everything we have done so far was simply in support of the main act: declaring the layout algorithms you have worked hard to develop (just to find out that there's hundreds of little details you got wrong; we've been there...). Here's what an algorithm declaration looks like:
 
 ```
-// The algorithm's ID, together with a subclass of AbstractLayoutProvider
-// that implements the algorithm (may have to be imported in the imports
-// section at the start of the file).
-algorithm algorithmid(TheAlgorithmClass) {
+// The algorithm's ID
+algorithm algorithmid(<class>) {
     // User-readable short name for the algorithm
     label "Excellent Algorithm"
 
@@ -219,7 +217,15 @@ algorithm algorithmid(TheAlgorithmClass) {
 }
 ```
 
-Two details deserve more explanation:
+Three details deserve more explanation:
+
+* `class`
+
+    The main class that provides the entry to your layout algorithm. This must be a subclass of `AbstractLayoutProvider` and may have to be imported in your metadata file's import section. `AbstractLayoutProvider` has an `initialize(String)` method that expects a `String` parameter to customize its behavior. You can define that parameter's value for your algorithm like this:
+
+    ```
+    algorithm myAlgorithm(TheAbstractLayoutProviderSubclass#TheParamterValue)
+    ```
 
 * `features`
     
