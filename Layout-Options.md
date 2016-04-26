@@ -1,9 +1,9 @@
-Layout properties or layout options are key-value pairs that configure the behavior of automatic layout algorithms. Let's look at all of the involved classes first before we concentrate on how to actually use them in practice.
+Layout options are key-value pairs that configure the behavior of automatic layout algorithms. Let's look at all of the involved classes first before we concentrate on how to actually use them in practice.
 
 
 # Involved Classes
 
-When it comes to properties, there are two main types we need to cover: the properties themselves, and the objects we can configure through properties.
+Layout options are represented by annotating objects with properties. There are two main types we need to cover: the properties themselves, and the objects we can configure through properties.
 
 
 ## Properties
@@ -81,7 +81,7 @@ false
 true
 ```
 
-This means that you can define multiple `IProperty` instances that describe the same property, but with different default values. That seems like an inconsistency, but it has an important reason. The layout options known to the Eclipse Layout Kernel are registered with the `LayoutMetaDataService`. Most are registered with a global default value. Layout algorithms declare which of those options they support, and in doing so can override that default value. Accordingly, they need their own `IProperty` instance with their own default value to retrieve property values. Which instance is used to set the property value does not matter, though.
+This means that you can define multiple `IProperty` instances that describe the same property, but with different default values. That seems like an inconsistency, but it has an important reason. The layout options known to the Eclipse Layout Kernel are registered with the `LayoutMetaDataService`. Most are registered with a global default value. Layout algorithms declare which of those options they support, and in doing so can override that default value. Accordingly, they need their own `IProperty` instance with their own default value to retrieve property values. This is why the ELK metadata tooling generates a separate layout metadata provider for each layout algorithm, complete `IProperty` objects for each supported layout option to retrieve its value with. Which `IProperty` object is used to _set_ the property value does not matter, though.
 
 
 # Defining Properties
