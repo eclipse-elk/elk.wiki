@@ -6,6 +6,7 @@
 * [[Using Algorithms Directly]]
 * [[Using Plain Java Layout]]
 * [[Using Eclipse Layout]]
+  * [[Enabling Layout for Your Tool]]
   * [[Customization Through Dependency Injection]]
 
 **[[Algorithm Developers]]**
