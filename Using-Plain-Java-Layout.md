@@ -9,7 +9,7 @@ The best way to invoke automatic layout is through a fully-fledged implementatio
 
 # The Layout Meta Data Service
 
-To know about which layout algorithms and layout properties are available, ELK keeps a central registry of layout meta data: the `LayoutMetaDataService`. The recursive graph layout engine looks at which layout algorithm should layout a given part of the layout graph and uses the meta data service to obtain an instance of that algorithm.
+To know about which layout algorithms and layout options are available, ELK keeps a central registry of layout meta data: the `LayoutMetaDataService`. The recursive graph layout engine looks at which layout algorithm should layout a given part of the layout graph and uses the meta data service to obtain an instance of that algorithm.
 
 When running in an Eclipse context, the meta data service is magically populated. In a plain Java application, you will have to populate the service yourself. Layout meta data are provided by `ILayoutMetaDataProvider`s. What you need to do is to obtain an instance of each relevant meta data provider and register it with the meta data service.
 
