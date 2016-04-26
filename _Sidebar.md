@@ -2,7 +2,7 @@
 * [Downloads](https://www.eclipse.org/elk/downloads.php)
 * [[Graph Data Structure]]
   * [[Coordinate System]]
-  * [[Layout Properties]]
+  * [[Layout Options]]
 * [[Using Algorithms Directly]]
 * [[Using Plain Java Layout]]
 * [[Using Eclipse Layout]]
