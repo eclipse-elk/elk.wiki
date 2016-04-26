@@ -1,6 +1,9 @@
-As described [[in other parts of the documentation|Using Plain Java Layout]], the _Eclipse Layout Kernel_ relies on metadata about all available layout algorithms and the layout properties they support. Supplying metadata for your layout algorithm is done by writing an _ELK Metadata File_ in our textual metadata language. The file is used by the ELK SDK to generate an `ILayoutMetaDataProvider` that knows how to register your algorithm's metadata with ELK and which contains definitions for your layout algorithm to access all layout properties it supports.
+As described [[in other parts of the documentation|Using Plain Java Layout]], the _Eclipse Layout Kernel_ relies on metadata about all available layout algorithms and the layout options they support. Supplying metadata for your layout algorithm is done by writing an _ELK Metadata File_ in our textual metadata language. The file is used by the ELK SDK to generate the following Java classes:
 
-This page explains how to do so. (Imagine the guy that narrates action film trailers reading the previous sentence to make it that much more compelling.)
+* An `ILayoutMetaDataProvider` that contains `IProperty` objects for each layout option you declare, along with a method that registers these options and layout algorithm categories with the `LayoutMetaDataService`. It is this class that needs to be registered with ELK's extension point.
+* One `ILayoutMetaDataProvider` for each algorithm you declare. This contains one `IProperty` object for each layout option your algorithm supports (with the configured default value), as well as a method that registers your algorithm and its supported options with the `LayoutMetaDataService`. You should use the `IProperty` objects in this class to retrieve layout option values to ensure that you get correct defaults if an option is not set. These classes do not have to be registered with ELK's extension point because they are automatically registered through the main metadata class.
+
+This page explains how to write a metadata file. (Imagine the guy that narrates action film trailers reading the previous sentence to make it that much more compelling.)
 
 
 # Creating and Registering Your Metadata File
@@ -17,7 +20,7 @@ Follow these steps to add a metadata file to your layout algorithm project:
     bundle {
         // Change the following line according to what you want the
         // package and name of your meta data provider to be
-        class properties.AwesomeOptions
+        metadataClass properties.AwesomeOptions
     }
     ```
     See below for details on what this is doing.
@@ -67,7 +70,7 @@ bundle {
     // The sub-package and name of the ILayoutMetaDataProvider that will be
     // generated for you. This is required for the generation process to
     // work.
-    class properties.AwesomeOptions
+    metadataClass properties.AwesomeOptions
 
     // A prefix that will automatically be added to the IDs of new layout
     // options declared in this metadata file. To save your a bit of typing.
@@ -79,7 +82,7 @@ bundle {
 
 ## Options
 
-While [[this section of our documentation|Layout Properties]] describes what layout properties are and how to use them, this section focusses on how to make their mere existence known to the world. Doing so will cause the ELK SDK to generate `IProperty` constants in your generated `ILayoutMetaDataProvider` that you can use as described [[in the aforementioned piece of documentation|Layout Properties]]. An option declaration can become rather complex, so here's what it generally looks like (we will go into the missing details below):
+While [[this section of our documentation|Layout Options]] describes what layout options are and how to use them, this section focuses on making their mere existence known to the world. Doing so will cause the ELK SDK to generate `IProperty` constants in your generated `ILayoutMetaDataProvider` that you can use as described [[in the aforementioned piece of documentation|Layout Properties]] to set layout option values. An option declaration can become rather complex, so here's what it generally looks like (we will go into the missing details below):
 
 ```
 // The option's ID, appended to the idPrefix declared in the bundle information
@@ -200,6 +203,11 @@ algorithm algorithmid(<class>) {
     description
         "A brief and completely sensible description of what this algorithm
          does. Will be shown to users."
+
+    // The name of the ILayoutMetaDataProvider class generated for this
+    // algorithm. Use the constants defined in that class from within your
+    // algorithm to access layout option values.
+    metadataClass properties.AlgorithmProperties
 
     // Optional path to an image that provides a preview of the kinds of
     // layouts this algorithm will produce. Relative to the plug-in's
