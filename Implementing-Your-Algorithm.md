@@ -28,3 +28,8 @@ There are two more methods your algorithm can, but does not have to implement:
 * `void dispose();`
 
     Called before your `AbstractLayoutProvider` subclass is thrown towards the garbage collector.
+
+
+# Layout Options
+
+It is worth reiterating here that it is important which `IProperty` instance your algorithm uses to retrieve the value of a layout option set on a graph element. Since the [[ELK metadata tooling|ELK Metadata Language]] generates a separate class with a complete set of `IProperty` instances for each algorithm, it makes sense to use these instances. The reason is that using them ensures that you get the correct default values configured for your layout algorithm when accessing layout options that were not set on a graph element.
