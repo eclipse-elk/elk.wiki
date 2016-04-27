@@ -249,3 +249,14 @@ Three details deserve more explanation:
     `multi_edges`       | Whether an algorithm supports edges that have the same source and target.
     `ports`             | Whether an algorithm supports edges connected to nodes through explicit ports.
     `self_loops`        | Whether an algorithm supports self loops (edges that connect a node to itself).
+
+* `supportedOptions`
+
+    Algorithms declare which layout options they support, either with their default values as originally declared or with overridden default values. Each supported options ends up as an `IProperty` constant in the algorithm's layout meta data provider, complete with correct default values. These constants should be used to retrieve option values from within the algorithm code.
+
+    An option support declaration looks like this:
+
+    ```
+    supports the.option.id          // Standard default value
+    supports the.option.id = 42     // Overridden default value
+    ```
