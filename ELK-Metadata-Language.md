@@ -173,6 +173,22 @@ group thegroupname {
 Groups do not just make the metadata file more readable, but also have an effect on the identifiers of your options: all the names of groups your options are in will be placed between the option ID prefix and the option's actual name, thus reflecting the grouping in option IDs as well.
 
 
+### A Note on Enumerations
+
+Layout options may well have an enumeration value type. Just as layout options can be declared to be advanced, this may also be true for enumeration values. Take for example a layout algorithm that offers different implementations of a certain feature. The implementation to be used is specified through a layout option that enumerates all possibilities. However, let us assume that some of the implementations are not quite ready for the public. (Homework assignment: work out five reasons why this could be the case.) The corresponding enumeration values can be annotated to make this clear:
+
+```java
+public enum Strategy {
+    WORKS_ALWAYS,
+    WORKS_ON_SUNDAYS,
+    @AdvancedPropertyValue
+    WORKS_IF_YOU_ARE_CAREFUL,
+    @ExperimentalPropertyValue
+    WORKS_IN_EXPERIMENTAL_CONDITIONS
+}
+```
+
+
 ## Categories
 
 Each layout algorithm can be assigned to a layout algorithm category. The categorization is for example used by the layout algorithm selection dialog or the documentation. While ELK already provides a number of predefined categories, this is how you would define your own:
