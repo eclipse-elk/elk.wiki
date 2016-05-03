@@ -14,5 +14,6 @@
 * [[Creating a New Project]]
 * [[ELK Metadata Language]]
 * [[Implementing Your Algorithm]]
+* [[Debugging Layout Algorithms]]
 
 **[[ELK Contributors]]**
