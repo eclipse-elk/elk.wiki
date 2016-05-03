@@ -6,6 +6,7 @@ Implementing your own layout algorithm basically consists of the following steps
 1. Create and configure a new Eclipse plug-in project.
 1. Create and register an `elkm` file that describes your algorithm and its support of layout properties.
 1. Implement your algorithm, updating the `elkm` file along the way.
+1. Debug your algorithm.
 
 Note that we have deliberately left out the part of "pulling your hair out while trying to understand which wretched detail of your complicated algorithm causes it to fail spectacularly" (we've been there...).
 
