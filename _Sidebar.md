@@ -10,7 +10,6 @@
 * [[Using Algorithms Directly]]
 * [[Using Plain Java Layout]]
 * [[Using Eclipse Layout]]
-  * [[Enabling Layout for Your Tool]]
   * [[Customization Through Dependency Injection]]
 
 **[[Algorithm Developers]]**
@@ -18,6 +17,6 @@
 * [[Creating a New Project]]
 * [[ELK Metadata Language]]
 * [[Implementing Your Algorithm]]
-* [[Debugging Layout Algorithms]]
+* [[Debugging Your Algorithm]]
 
 **[[ELK Contributors]]**
