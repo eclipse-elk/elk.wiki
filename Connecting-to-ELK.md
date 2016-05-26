@@ -25,7 +25,8 @@ A typical implementation of this method will look something like this:
 
 ```java
 public boolean supports(final Object object) {
-    // This method may be invoked on a whole collection of elements selected in an editor
+    // This method may be invoked on a whole collection of elements selected
+    // in an editor
     if (object instanceof Collection) {
         // Check if we support layout on at least one of the selected objects
         for (Object o : (Collection<?>) object) {
@@ -36,9 +37,10 @@ public boolean supports(final Object object) {
         return false;
     }
 
-    // If it is not a collection, it may be either a workbench part we support or the
-    // diagram element class we already checked for above
-    return object instanceof WorkbenchPartImplementation || object instanceof SomeDiagramClassWeSupport;
+    // If it is not a collection, it may be either a workbench part we support
+    // or the diagram element class we already checked for above
+    return object instanceof WorkbenchPartImplementation
+        || object instanceof SomeDiagramClassWeSupport;
 }
 ```
 
@@ -49,10 +51,10 @@ If the diagram layout engine has determined which setup supports layout on a giv
 
 ```java
 public Injector createInjector(final Module defaultModule) {
-    // Modules basically provide a mapping between types and implementations to instantiate
-    // whenever an instance of the type is requested. We use the default module supplied by
-    // ELK and override that with custom overrides to get our IDiagramLayoutConnector to
-    // enter the picture.
+    // Modules basically provide a mapping between types and implementations
+    // to instantiate whenever an instance of the type is requested. We use
+    // the default module supplied by ELK and override that with custom
+    // overrides to get our IDiagramLayoutConnector to enter the picture.
     return Guice.createInjector(
         Modules.override(defaultModule).with(new AwesomeLayoutModule()));
 }
@@ -61,7 +63,8 @@ public static class AwesomeLayoutModule implements Module {
     @Override
     public void configure(final Binder binder) {
         // This is the most important binding
-        binder.bind(IDiagramLayoutConnector.class).to(MyAwesomeDiagramLayoutConnector.class);
+        binder.bind(IDiagramLayoutConnector.class)
+              .to(MyAwesomeDiagramLayoutConnector.class);
     }
 }
 ```
