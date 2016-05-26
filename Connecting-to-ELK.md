@@ -8,7 +8,7 @@ To connect to ELK, there are two things you will have to do:
 The rest of this page will look at each of these in turn.
 
 
-# Implementing `ILayoutSetup`
+# The Layout Setup
 
 An `ILayoutSetup` implementation consists of just two methods:
 
@@ -72,6 +72,29 @@ public static class AwesomeLayoutModule implements Module {
 An implementation can of course add more bindings. See our section on dependency injection for more information on what makes sense here.
 
 
-# Implementing `IDiagramLayoutConnector`
+# The Layout Connector
 
-**TODO: Write this section!**
+An `IDiagramLayoutConnector` implementation consists of the following methods:
+
+```java
+LayoutMapping buildLayoutGraph(IWorkbenchPart workbenchPart, Object diagramPart);
+void applyLayout(LayoutMapping mapping, IPropertyHolder settings);
+```
+
+These methods pretty much correspond to the beginning and the end of the layout process: extracting the layout graph from whatever layout is invoked on, and applying the layout information back to the diagram. Let's take a look at how these methods should be implemented.
+
+## The `buildLayoutGraph(...) Method
+
+**TODO: Document!**
+
+Things to mention:
+
+* How to create elements of the KGraph (ElkUtil? Will that still be necessary with the new graph data structure?)
+* Should the graph element coordinates be initialized with the coordinates they have in the original diagram?
+
+
+## The `applyLayout(...)` Method
+
+This method accepts two arguments: the `LayoutMapping` created by `buildLayoutGraph(...)`, and an `IPropertyHolder` that may hold additional options controlling the layout process. These options will usually include things such as whether the application of the layout should be animated and whether the diagram zoomed and positioned such that it is completely visible in the editor.
+
+The most important thing the `applyLayout(...)` implementation will do is to iterate over the diagram elements and to apply the layout results back to them. At best, this just means copying values over. At worst, this will include transforming coordinates from the KGraph coordinate system back to whatever coordinate system the diagram editor uses.
