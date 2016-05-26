@@ -83,14 +83,22 @@ void applyLayout(LayoutMapping mapping, IPropertyHolder settings);
 
 These methods pretty much correspond to the beginning and the end of the layout process: extracting the layout graph from whatever layout is invoked on, and applying the layout information back to the diagram. Let's take a look at how these methods should be implemented.
 
-## The `buildLayoutGraph(...) Method
+## The `buildLayoutGraph(...)` Method
 
-**TODO: Document!**
+This is the method that turns a diagram into a KGraph that ELK can then work with. It produces an instance of the `LayoutMapping` class, which contains information so important to the layout process that we should list them all:
+
+* The root of the created KGraph. This is what is later fed into the recursive diagram layout engine to run automatic layout on.
+* The top-level diagram part that layout was originally invoked on. This will usually be something that represents the diagram or a part of it in the diagram editor (think `IGraphicalEditPart` for GMF).
+* A bi-directional mapping between diagram parts and the KGraph elements that were created for them. This is probably the most important bit: it will later allow us to apply the layout information contained in the KGraph back to the correct diagram elements.
+* The workbench part layout was invoked on, if any. Admittedly, this is less important, which is why it comes last in this list.
+
+**TODO: Write more documentation!**
 
 Things to mention:
 
 * How to create elements of the KGraph (ElkUtil? Will that still be necessary with the new graph data structure?)
 * Should the graph element coordinates be initialized with the coordinates they have in the original diagram?
+* Should the graph elements already have their layout options set such that they are ready for layout?
 
 
 ## The `applyLayout(...)` Method
