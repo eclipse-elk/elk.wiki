@@ -1,5 +1,9 @@
-**[[Tool Developers]]**
+**[[Getting Started]]**
 * [Downloads](https://www.eclipse.org/elk/downloads.php)
+* [[Layout for GMF Editors]]
+* [[Layout for Graphiti Editors]]
+
+**[[Tool Developers]]**
 * [[Graph Data Structure]]
   * [[Coordinate System]]
   * [[Layout Options]]
