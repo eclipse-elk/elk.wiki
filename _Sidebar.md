@@ -10,7 +10,8 @@
 * [[Using Algorithms Directly]]
 * [[Using Plain Java Layout]]
 * [[Using Eclipse Layout]]
-  * [[Customization Through Dependency Injection]]
+  * [[Connecting to ELK]]
+  * [[Dependency Injection]]
 
 **[[Algorithm Developers]]**
 * [[Getting Eclipse Ready]]
