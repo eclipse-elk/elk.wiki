@@ -13,9 +13,8 @@ The rest of this page will look at each of these in turn.
 An `ILayoutSetup` implementation consists of just two methods:
 
 ```java
-public boolean supports(Object object);
-
-public Injector createInjector(Module defaultModule);
+boolean supports(Object object);
+Injector createInjector(Module defaultModule);
 ```
 
 ## The `supports(...)` Method
@@ -42,6 +41,32 @@ public boolean supports(final Object object) {
     return object instanceof WorkbenchPartImplementation || object instanceof SomeDiagramClassWeSupport;
 }
 ```
+
+
+## The `createInjector(...)` Method
+
+If the diagram layout engine has determined which setup supports layout on a given object, it will use that setup to get its hands on an injector that can supply implementations of the different components involved in the layout process. The most important of these is an implementation of `IDiagramLayoutConnector`, which we will look at in a minute. A typical implementation will look something like this:
+
+```java
+public Injector createInjector(final Module defaultModule) {
+    // Modules basically provide a mapping between types and implementations to instantiate
+    // whenever an instance of the type is requested. We use the default module supplied by
+    // ELK and override that with custom overrides to get our IDiagramLayoutConnector to
+    // enter the picture.
+    return Guice.createInjector(
+        Modules.override(defaultModule).with(new AwesomeLayoutModule()));
+}
+
+public static class AwesomeLayoutModule implements Module {
+    @Override
+    public void configure(final Binder binder) {
+        // This is the most important binding
+        binder.bind(IDiagramLayoutConnector.class).to(MyAwesomeDiagramLayoutConnector.class);
+    }
+}
+```
+
+An implementation can of course add more bindings. See our section on dependency injection for more information on what makes sense here.
 
 
 # Implementing `IDiagramLayoutConnector`
