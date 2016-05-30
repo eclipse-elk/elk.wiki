@@ -12,12 +12,35 @@ The `Parameters` class is used to control how layout is executed on a graph. So 
 
 Let us examine the `Parameters` class a bit more closely. Here's what it can do:
 
-* It lets you specify layout runs. Of course, each layout algorithm may expect the graph to be configured differently, so each layout run is specified by adding a `LayoutConfigurator` that is used to configure layout options on the graph before the next layout algorithm is run. **TODO: Describe how to add layout runs and configure stuff.**
+* It lets you specify layout runs. Of course, each layout algorithm may expect the graph to be configured differently, so each layout run is specified by adding a `LayoutConfigurator` which is used to configure layout options on the graph before the next layout algorithm is run. We will examine layout configurators in a bit more detail below.
 
-* TODO: Write about global settings.
+* ELK distinguishes layout options that layout algorithms care about from layout options that may have more meaning for the layout engine or your layout connectors. The latter are called _global settings_ and are stored in the parameters as well. This may for example include settings such as whether to animate the application of layout results, so that your diagram's elements neatly morph into their new places. Of course you are free to introduce your own global settings and feed them into your parameters.
+
+Let's come back to layout configurators and see how they work. Basically, each layout configurator added to your parameters can set an arbitrary number of layout options on different elements of your KGraph. Also, it can be configured to clear all previous configuration stored in the graph. To specify the options to set, there are two possibilities. First, you can specify concrete objects in the graph structure to set options on. And second, you can specify whole classes of graph elements to set options on. Here's some example code that should make everything a bit clearer:
+
+```java
+LayoutConfigurator configurator = new LayoutConfigurator();
+
+// Configure layout options for a concrete graph object
+configurator.configure(myVerySpecialNode)
+    .setProperty(CoreOptions.INTERACTIVE, true)
+    .setProperty(CoreOptions.PORT_CONSTRAINTS, PortConstraints.FIXED);
+
+// Configure layout options for all nodes
+configurator.configure(KNode.class)
+    .setProperty(CoreOptions.ALGORITHM, "org.eclipse.elk.layered")
+    .setProperty(CoreOptions.SPACING_NODE, 30.0f);
+```
+
+This configurator can then be put into a `Parameters` object that can be passed to the `DiagramLayoutEngine`:
+
+```java
+DiagramLayoutEngine.Parameters params = new DiagramLayoutEngine.Parameters();
+params.addLayoutRun(configurator);
+DiagramLayoutEngine.invokeLayout(workbenchPart, diagramPart, params);
+```
 
 
 # Layout Configuration Management
 
-
-
+**TODO:** Explain what the layout configuration manager does and what layout configuration stores do.
