@@ -92,13 +92,11 @@ This is the method that turns a diagram into a KGraph that ELK can then work wit
 * A bi-directional mapping between diagram parts and the KGraph elements that were created for them. This is probably the most important bit: it will later allow us to apply the layout information contained in the KGraph back to the correct diagram elements.
 * The workbench part layout was invoked on, if any. Admittedly, this is less important, which is why it comes last in this list.
 
-**TODO: Write more documentation!**
+Since this method determines the structure of the graph layout algorithms will be run on, it is what has the most impact on what your results will look like. It is thus a good idea to spend some time (and thought) on how to implement it. You should think about the following two aspects: the layout graph's structure, and the layout configuration.
 
-Things to mention:
+Regarding the layout graph's structure, the main task is to decide which of your diagram elements map to which kinds of layout graph elements. Should an element be represented as a node? Is it a label? Should my nodes have explicit points for edges to attach to? Do certain nodes contain other nodes? Which diagram elements need to be represented in the layout graph in the first place?
 
-* How to create elements of the KGraph (ElkUtil? Will that still be necessary with the new graph data structure?)
-* Should the graph element coordinates be initialized with the coordinates they have in the original diagram?
-* Should the graph elements already have their layout options set such that they are ready for layout?
+Regarding the layout configuration, your layout connector is expected to build a fully configured KGraph (except for some advanced configuration issues, which we will look at on another page). This primarily includes setting the correct layout options that yield the results you want. However, this may also include writing the current coordinates of diagram elements into the KGraph. This is mostly important for what we call _interactive layout algorithms_: layout algorithms that take current positions into account when calculating new ones instead of simply calculating new coordinates from scratch.
 
 
 ## The `applyLayout(...)` Method
