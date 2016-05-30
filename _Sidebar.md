@@ -11,6 +11,8 @@
 * [[Using Plain Java Layout]]
 * [[Using Eclipse Layout]]
   * [[Connecting to ELK]]
+  * [[Advanced Layout Configuration]]
+  * [[Advanced Layout Execution]]
   * [[Dependency Injection]]
 
 **[[Algorithm Developers]]**
