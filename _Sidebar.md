@@ -18,6 +18,7 @@
 * [[Getting Eclipse Ready]]
 * [[Creating a New Project]]
 * [[ELK Metadata Language]]
+  * [[Automatic Builds]]
 * [[Implementing Your Algorithm]]
 * [[Debugging Your Algorithm]]
 
