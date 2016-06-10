@@ -12,6 +12,7 @@
 * [[Using Eclipse Layout]]
   * [[Connecting to ELK]]
   * [[Advanced Configuration]]
+  * [[Layout View Support]]
   * [[Dependency Injection]]
 
 **[[Algorithm Developers]]**
