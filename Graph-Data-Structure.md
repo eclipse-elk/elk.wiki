@@ -4,7 +4,7 @@ To represent graphs that should be laid out, the Eclipse Layout Kernel provides 
 
 **TODO: Insert a picture**
 
-* **Inclusion Tree:** The parent-child relationships of all nodes. This is basically a visualization of node containments in the EMF data structure.
+* **Inclusion Tree:** The parent-child relationships of all nodes. This is basically the node containments in the EMF data structure. Note that in an ELK graph, the tree always has a single root node that represents the drawing area. Top-level nodes are children of that root node.
 
 * **Graph:** A set of nodes and edges.
 
