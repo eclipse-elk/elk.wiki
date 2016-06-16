@@ -24,7 +24,7 @@ To represent graphs that should be laid out, the Eclipse Layout Kernel provides 
 
     * *Hierarchical Edge:* An edge that is not simple.
 
-        * *Short Hierarchical Edge:* A hierarchical edge where the source node's parent is the parent of the target node's parent, or the other way round. In more simple terms, a short hierarchical edge connects nodes in adjacent layers of hierarchy.
+        * *Short Hierarchical Edge:* A hierarchical edge that only has to leave (or enter) a single hierarchical node to get to its target. Thus, a short hierarchical edge connects nodes in adjacent layers of hierarchy.
 
         * *Long Hierarchical Edge:* A hierarchical edge that is not a short hierarchical edge.
 
