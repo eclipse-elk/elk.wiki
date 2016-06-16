@@ -1,1 +1,39 @@
-To represent graphs that should be laid out, the Eclipse Layout Kernel provides a robust EMF-based data structure. This structure is scheduled to be changed soon. Once that change is complete, we will provide more documentation here. Until that time, however, please refer [to our old documentation](http://rtsys.informatik.uni-kiel.de/confluence/x/U4EN).
+To represent graphs that should be laid out, the Eclipse Layout Kernel provides a robust EMF-based data structure. This page is about describing that graph data structure. Please note that the graph data structure is scheduled to be changed soon. Once that change is complete, we will provide more documentation here. Until that time, however, please refer [to our old documentation](http://rtsys.informatik.uni-kiel.de/confluence/x/U4EN). What we do have here already are a list of terms.
+
+# Terminology
+
+**TODO: Insert a picture**
+
+* **Inclusion Tree:** The parent-child relationships of all nodes. This is basically a visualization of node containments in the EMF data structure.
+
+* **Graph:** A set of nodes and edges.
+
+    * *Simple Graph:* All children of a single node.
+
+    * *Hierarchical Graph:* All descendants of a single node. Although the word "all" is a bit too strong here: we may choose to exclude all descendants of one of the node's descendants.
+
+* **Node:**
+
+    * *Simple Node:* A node that does not contain child nodes.
+
+    * *Hierarchical Node:* A node that contains child nodes.
+
+* **Edge:**
+
+    * *Simple Edge:* An edge that connects two nodes in the same simple graph. This of course implies that the edge's source and target nodes both have the same parent node.
+
+    * *Hierarchical Edge:* An edge that is not simple.
+
+        * *Short Hierarchical Edge:* A hierarchical edge where the source node's parent is the parent of the target node's parent, or the other way round. In more simple terms, a short hierarchical edge connects nodes in adjacent layers of hierarchy.
+
+        * *Long Hierarchical Edge:* A hierarchical edge that is not a short hierarchical edge.
+
+* **Port:** An explicit connection point on a node for edges to connect to.
+
+    * *Simple Port:* A port on a simple node, or a port that does not have incident hierarchical edges.
+
+    * *Hierarchical Port:* A port on a hierarchical node that has incident hierarchical edges.
+
+* **Root Node:** The root of the inclusion tree.
+
+    * *Root Node of a Graph:* The lowest common ancestor of all nodes in the graph.
