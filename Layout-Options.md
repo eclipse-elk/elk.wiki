@@ -51,27 +51,27 @@ To get hold of the properties of a graph element, use code such as this:
 ```java
 KGraphElement graphElement = ...;
 KLayoutData layoutData = graphElement.getData(KLayoutData.class);
-boolean debugMode = layoutData.getProperty(CoreOptions.DEBUG_MODE);
+boolean debugMode = layoutData.getProperty(MyAlgorithmOptions.DEBUG_MODE);
 ```
 
-Of course, since `IProperty` is a generic type, there is no explicit type casting involved here. Also, if the `CoreOptions.DEBUG_MODE` property is not set on `layoutData`, the `getProperty(...)` method will simply return the property's default value, which in this case is `false`. Why is it `false`, though? Where does the default value come from?
+Of course, since `IProperty` is a generic type, there is no explicit type casting involved here. Also, if the `MyAlgorithmOptions.DEBUG_MODE` property is not set on `layoutData`, the `getProperty(...)` method will simply return the property's default value, which in this case is `false`. Why is it `false`, though? Where does the default value come from?
 
 When the `getProperty(...)` method determines that the property whose value it should retrieve is not actually configured, it asks the passed `IProperty` instance for the default value to be returned. This has an important consequence. Consider the following code:
 
 ```java
-IProperty<Boolean> falseDefault = new Property<>(
+final IProperty<Boolean> FALSE_DEFAULT = new Property<>(
     "an.excellent.example.property",
     false);
-IProperty<Boolean> trueDefault = new Property<>(
+final IProperty<Boolean> TRUE_DEFAULT = new Property<>(
     "an.excellent.example.property",
     true);
 
 // Setting the property value to null effectively undefines the
 // property for the property holder
-propertyHolder.setProperty(falseDefault, null);
-System.out.println(propertyHolder.getProperty(falseDefault));
-propertyHolder.setProperty(falseDefault, null);
-System.out.println(propertyHolder.getProperty(trueDefault));
+propertyHolder.setProperty(FALSE_DEFAULT, null);
+System.out.println(propertyHolder.getProperty(FALSE_DEFAULT));
+propertyHolder.setProperty(FALSE_DEFAULT, null);
+System.out.println(propertyHolder.getProperty(TRUE_DEFAULT));
 ```
 
 This code will produce the following output:
@@ -82,6 +82,8 @@ true
 ```
 
 This means that you can define multiple `IProperty` instances that describe the same property, but with different default values. That seems like an inconsistency, but it has an important reason. The layout options known to the Eclipse Layout Kernel are registered with the `LayoutMetaDataService`. Most are registered with a global default value. Layout algorithms declare which of those options they support, and in doing so can override that default value. Accordingly, they need their own `IProperty` instance with their own default value to retrieve property values. This is why the ELK metadata tooling generates a separate layout metadata provider for each layout algorithm, complete `IProperty` objects for each supported layout option to retrieve its value with. Which `IProperty` object is used to _set_ the property value does not matter, though.
+
+That is the reason why the first example above does not use `CoreOptions.DEBUG_MODE` to retrieve the property value, but `MyAlgorithmOptions.DEBUG_MODE` (where `MyAlgorithmOptions` is the metadata class generated for your layout algorithm).
 
 
 # Defining Properties
