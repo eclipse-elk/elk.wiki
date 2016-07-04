@@ -51,6 +51,8 @@ To get hold of the properties of a graph element, use code such as this:
 ```java
 KGraphElement graphElement = ...;
 KLayoutData layoutData = graphElement.getData(KLayoutData.class);
+// Note that we do not use CoreOptions to access the property
+// (see below for why that is)
 boolean debugMode = layoutData.getProperty(MyAlgorithmOptions.DEBUG_MODE);
 ```
 
