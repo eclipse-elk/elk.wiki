@@ -2,9 +2,21 @@ To represent graphs that should be laid out, the Eclipse Layout Kernel provides 
 
 # Terminology
 
+## Graphs
+
+This is a simple example graph along with the terminology that goes with it.
+
 [[graphics/graph_graph.png|alt=Terminology relating to graphs.]]
 
+
+## Inclusion Trees
+
+Inclusion trees capture the hierarchical structure of a graph. See below for the inclusion tree of the graph we just saw, along with the terminology that goes with it.
+
 [[graphics/graph_inclusionTree.png|alt=Terminology relating to the inclusion tree.]]
+
+
+## Definitions
 
 * **Inclusion Tree:** The parent-child relationships of all nodes. This is basically the node containments in the EMF data structure. Note that in an ELK graph, the tree always has a single root node that represents the drawing area. Top-level nodes are children of that root node.
 
