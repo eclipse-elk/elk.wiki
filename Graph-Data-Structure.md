@@ -2,15 +2,17 @@ To represent graphs that should be laid out, the Eclipse Layout Kernel provides 
 
 # Terminology
 
-**TODO: Insert a picture**
+[[graphics/graph_graph.png|alt=Terminology relating to graphs.]]
+
+[[graphics/graph_inclusionTree.png|alt=Terminology relating to the inclusion tree.]]
 
 * **Inclusion Tree:** The parent-child relationships of all nodes. This is basically the node containments in the EMF data structure. Note that in an ELK graph, the tree always has a single root node that represents the drawing area. Top-level nodes are children of that root node.
 
 * **Graph:** A set of nodes and edges and whatever else belongs to them (labels, ports, ...).
 
-    * *Simple Graph:* All children of a single node.
+    * *Simple Graph:* All children of a single node. The node represents that simple graph. This means that if the objects that the graph consists of are to be passed to a layout algorithm, this is done by simply passing the node object that represents that graph.
 
-    * *Hierarchical Graph:* All descendants of a single node. Although the word "all" is a bit too strong here: we may choose to exclude all descendants of one of the node's descendants.
+    * *Hierarchical Graph:* All descendants of a single node. Although the word "all" is a bit too strong here: we may choose to exclude all descendants of one of the node's descendants. Similar to simple graphs, that single node represents the hierarchical graph. The root node represents the whole graph (see below) and is simply a special case of this rule.
 
 * **Node:**
 
