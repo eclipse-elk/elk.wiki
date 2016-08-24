@@ -20,7 +20,7 @@ The layout time view registers with the `DiagramLayoutEngine` to be notified whe
 
 [[graphics/layout_time_view_enable.png|alt=Enabling layout time measurements]]
 
-Once enabled, the view displays two values for each item: the _time_ and the _local time_. The former is the amount of time spent for an item and all of its sub-items. Local time is the time spent on the item alone, without any sub-items.
+Once enabled, the view displays two values for each item: the _time_ and the _local time_. The former is the amount of time spent for an item and all of its sub-items. Local time is the time spent on the item alone, without any sub-items (this value is omitted for items that do not have any sub-items, since it would be equal to the normal time value anyway).
 
 To take advantage of the layout time view, your algorithm must make proper use of the `IElkProgressMonitor` passed to it. The tree of progress monitors (and sub-monitors) is what gets displayed in the layout time view. Be sure to do something like this:
 
