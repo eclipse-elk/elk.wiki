@@ -10,7 +10,28 @@ Once you [[have everything set up|Setting Everything Up]] it is time to start ge
 
 1. **Tickets**
 
+   Of course we have [a list of issues](https://github.com/eclipse/elk/issues). If you want to work on one of them, you should mention your intentions there to let us know that we should not start working on the issue ourselves. Also, we might have helpful input for you to think about. If you want to implement a feature that we do not have an issue for yet, open one.
+
 1. **Proper Commit Messages**
+
+   This is an example of what we consider to be a proper commit message:
+   
+   ```
+   Core, Layered: Fix labels with layout directions #58
+   
+   Using node labels inside compound nodes that are configured to use
+   different layout directions resulted in problems with calculated insets.
+   
+   Signed-off-by: Christoph Daniel Schulze <cds@informatik.uni-kiel.de>
+   ```
+
+   It consists of three parts:
+
+   1. A first line that summarizes the commit. The summary starts by mentioning the general parts of the project that the commit affects, followed by a summary and a reference to the issue the commit is associated with. If there is no such issue, you can of course omit that.
+
+   1. An optional paragraph (separated from the first line by a blank line) that provides more information, if necessary.
+
+   1. A sign-off, preceded by a blank line. This is your name followed by the e-mail address that belongs to your [Eclipse.org](https://www.eclipse.org/) account. The sign-off is important. With this, you confirm that to the best of your knowledge your commit complies with the [Certificate of Origin](http://www.eclipse.org/legal/CoO.php) that you promised to honor when you signed the Eclipse ECA.
 
 1. **Contributing Your Code**
 
