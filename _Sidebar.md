@@ -24,3 +24,5 @@
 * [[Debugging Your Algorithm]]
 
 **[[ELK Contributors]]**
+* [[Setting Everything Up]]
+* [[Development Workflow]]
