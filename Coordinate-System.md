@@ -1,3 +1,8 @@
-When talking about the layout of a graph, we have to agree on how coordinates of graph elements are to be stored and interpreted. While this will change once we have a new graph structure, ELK's KGraph data structure relies on being annotated with layout data. The annotations are instances of the KLayoutData meta model, [which is documented here](http://rtsys.informatik.uni-kiel.de/confluence/x/V4EN).
+When talking about the layout of a graph, we have to agree on how coordinates of graph elements are to be stored and interpreted. For the ELK graph, this is how it works:
 
-Once the new data structure is complete, we will update the documentation in this wiki accordingly.
+[[graphics/layout-reference-points.png|alt=Coordinate system reference]]
+
+The coordinates of most elements are relative to their parent element. There are a few exceptions:
+
+* Edge labels are relative to the coordinate system their edge is relative to.
+* Source points, bend points, and target points of edges are relative to the edge's containing node. Following the usual containment conventions (as implemented in `ElkGraphUtil`) results in what is displayed in the image above.
