@@ -4,4 +4,3 @@ The *Eclipse Layout Kernel (ELK)* implements an infrastructure to connect diagra
 # Where to Go
 
 * [Project homepage](http://www.eclipse.org/elk)
-* [Project documentation](https://eclipse.github.io/elk/)
